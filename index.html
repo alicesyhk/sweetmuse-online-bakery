@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Muse | Premium Social Post & High-End Visual Prompt Suite</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display for premium look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght=0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons for graphics -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f5f2;
+        }
+        .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom Scrollbar for sleek UI */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e5e7eb;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d1d5db;
+        }
+        /* 9:16 Aspect Ratio Mockup Frame */
+        .infographic-container {
+            aspect-ratio: 9 / 16;
+            width: 100%;
+            max-width: 400px;
+        }
+        /* Premium Soft Glow styling */
+        .premium-glow {
+            box-shadow: 0 20px 50px -12px rgba(180, 83, 9, 0.15), 0 0 40px rgba(180, 83, 9, 0.05);
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .premium-glow:hover {
+            box-shadow: 0 30px 60px -15px rgba(180, 83, 9, 0.25), 0 0 50px rgba(180, 83, 9, 0.1);
+            transform: translateY(-6px);
+        }
+        /* Pulse for highlight triggers */
+        .glow-trigger {
+            animation: pulse-border 2s infinite alternate;
+        }
+        @keyframes pulse-border {
+            0% { border-color: rgba(217, 119, 6, 0.4); box-shadow: 0 0 5px rgba(217, 119, 6, 0.2); }
+            100% { border-color: rgba(217, 119, 6, 0.9); box-shadow: 0 0 15px rgba(217, 119, 6, 0.5); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col selection:bg-amber-100 selection:text-amber-900">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white border-b border-amber-100 shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <div class="bg-gradient-to-br from-amber-500 via-rose-500 to-amber-600 text-white p-3 rounded-2xl shadow-lg shadow-rose-100">
+                    <i class="fa-solid fa-cake-candles text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-black text-slate-900 tracking-tight serif-font">Sweet Muse <span class="text-amber-600 font-sans text-xs font-bold uppercase tracking-widest ml-2 bg-amber-50 px-2.5 py-1 rounded-md border border-amber-200">Studio</span></h1>
+                    <p class="text-[11px] text-amber-700 font-bold uppercase tracking-widest">Master-Level 20+ Years Custom Design Lounge</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="hidden lg:inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100">
+                    <span class="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-ping"></span> Live FB Compliance Engine
+                </span>
+                <a href="https://www.sweetmuse.com.hk/" target="_blank" class="text-xs font-bold text-rose-600 hover:text-rose-700 bg-rose-50 px-4 py-2 rounded-xl border border-rose-100 transition duration-300 flex items-center space-x-1">
+                    <span>Visit Live Store</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Layout -->
+    <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Left Column: Controls & Category Selectors (4 Cols) -->
+        <section class="lg:col-span-4 space-y-6">
+            <!-- Strategic Advisor Info Box -->
+            <div class="bg-gradient-to-br from-slate-950 to-slate-900 p-6 rounded-3xl text-white shadow-2xl relative overflow-hidden border border-slate-800">
+                <div class="absolute -right-16 -bottom-16 text-slate-800/40 text-[12rem] font-bold select-none pointer-events-none"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <div class="flex items-center space-x-2 text-amber-400 font-bold text-xs uppercase tracking-wider mb-3">
+                    <i class="fa-solid fa-sparkles animate-pulse"></i>
+                    <span>Elite Visual Brief Architect</span>
+                </div>
+                <h2 class="text-2xl font-bold leading-tight mb-3 serif-font">Visual Excellence Station</h2>
+                <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                    The third column displays your beautiful, highly detailed **9:16 Visual Blueprint Poster** styled for <b>Sweet Muse</b>. Use the controls below to select your campaign category and copy premium prompts to generate photorealistic masterpieces in ChatGPT.
+                </p>
+                <div class="flex items-center space-x-2 text-[11px] text-amber-300/90 font-medium bg-amber-950/40 p-2.5 rounded-xl border border-amber-900/30">
+                    <i class="fa-solid fa-circle-info text-amber-400"></i>
+                    <span>Each campaign is designed dynamically with custom vector representations.</span>
+                </div>
+            </div>
+
+            <!-- Categories Selectors -->
+            <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm space-y-5">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xs font-black text-slate-500 uppercase tracking-widest">Select Category</h3>
+                    <span id="current-index-badge" class="text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100 px-2.5 py-0.5 rounded-full">1 / 18</span>
+                </div>
+                
+                <!-- Category Dropdown -->
+                <div class="relative">
+                    <select id="category-dropdown" class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 focus:outline-none transition appearance-none cursor-pointer">
+                        <!-- Dynamic options loaded via JS -->
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-slate-500">
+                        <i class="fa-solid fa-chevron-down text-sm"></i>
+                    </div>
+                </div>
+
+                <!-- Customizer Panel for Styling -->
+                <div class="border-t border-slate-100 pt-5 space-y-4">
+                    <h4 class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center space-x-1.5">
+                        <i class="fa-solid fa-sliders text-amber-500"></i>
+                        <span>Card Customizer & Brand Styles</span>
+                    </h4>
+                    
+                    <!-- Color Themes -->
+                    <div>
+                        <label class="text-xs text-slate-500 block mb-2 font-medium">Color Palette (Live Preview)</label>
+                        <div class="grid grid-cols-4 gap-2">
+                            <button onclick="setTheme('rose')" id="theme-btn-rose" class="h-9 rounded-xl bg-rose-500 border border-rose-600 relative flex items-center justify-center text-white text-xs font-bold transition-all hover:scale-105" title="Rose Quartz Theme">Rose</button>
+                            <button onclick="setTheme('gold')" id="theme-btn-gold" class="h-9 rounded-xl bg-amber-600 border border-amber-700 relative flex items-center justify-center text-white text-xs font-bold transition-all hover:scale-105" title="Luxury Gold Theme">Gold</button>
+                            <button onclick="setTheme('emerald')" id="theme-btn-emerald" class="h-9 rounded-xl bg-emerald-600 border border-emerald-700 relative flex items-center justify-center text-white text-xs font-bold transition-all hover:scale-105" title="Fresh Garden Theme">Mint</button>
+                            <button onclick="setTheme('violet')" id="theme-btn-violet" class="h-9 rounded-xl bg-violet-600 border border-violet-700 relative flex items-center justify-center text-white text-xs font-bold transition-all hover:scale-105" title="Premium Royal Violet">Royal</button>
+                        </div>
+                    </div>
+
+                    <!-- Live Edits for the Poster Visual Blueprint -->
+                    <div class="space-y-3 pt-2">
+                        <div>
+                            <label class="text-xs text-slate-500 block mb-1 font-medium">Custom Card Title</label>
+                            <input id="info-custom-headline" type="text" oninput="updateVisualTexts()" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl p-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 font-medium" placeholder="Override main headline">
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="text-xs text-slate-500 block mb-1 font-medium">Concept Tag #1</label>
+                                <input id="info-custom-tag1" type="text" oninput="updateVisualTexts()" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl p-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Tag 1">
+                            </div>
+                            <div>
+                                <label class="text-xs text-slate-500 block mb-1 font-medium">Concept Tag #2</label>
+                                <input id="info-custom-tag2" type="text" oninput="updateVisualTexts()" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl p-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Tag 2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Generate Buttons -->
+            <div class="flex flex-col gap-3">
+                <button id="btn-copy-prompt-main" onclick="copyPromptToClipboard()" class="w-full bg-gradient-to-r from-amber-500 via-amber-600 to-rose-600 hover:from-amber-600 hover:to-rose-700 text-white font-black py-4 px-4 rounded-2xl shadow-xl shadow-amber-200 hover:shadow-2xl hover:shadow-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
+                    <i class="fa-solid fa-copy text-lg"></i>
+                    <span>📋 Copy ChatGPT Prompt</span>
+                </button>
+                <button id="btn-next" onclick="generateNext()" class="w-full bg-slate-900 hover:bg-slate-800 text-slate-200 hover:text-white font-bold py-4 px-4 rounded-2xl transition duration-300 flex items-center justify-center space-x-2 text-xs uppercase tracking-widest">
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                    <span>Next Category Campaign</span>
+                </button>
+                <div class="grid grid-cols-2 gap-3">
+                    <button onclick="prevCategory()" class="bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold py-3 px-4 rounded-xl text-xs transition flex items-center justify-center space-x-1.5">
+                        <i class="fa-solid fa-angle-left"></i>
+                        <span>Previous</span>
+                    </button>
+                    <button onclick="nextCategory()" class="bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold py-3 px-4 rounded-xl text-xs transition flex items-center justify-center space-x-1.5">
+                        <span>Next</span>
+                        <i class="fa-solid fa-angle-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Center Column: Optimized FB Copy (4 Cols) -->
+        <section class="lg:col-span-4 space-y-6">
+            <div class="bg-white rounded-3xl border border-slate-100 shadow-sm overflow-hidden flex flex-col h-full min-h-[640px]">
+                
+                <!-- Social Post Header -->
+                <div class="bg-slate-50 border-b border-slate-100 p-5 flex items-center justify-between">
+                    <div class="flex items-center space-x-2.5">
+                        <span class="w-3.5 h-3.5 rounded-full bg-rose-500 animate-pulse"></span>
+                        <span class="text-xs font-black text-slate-500 uppercase tracking-widest">Optimized FB Copy</span>
+                    </div>
+                    <!-- Word Count Badge -->
+                    <div class="flex items-center space-x-2">
+                        <span id="word-count-badge" class="text-xs font-bold bg-rose-50 text-rose-600 px-3 py-1 rounded-full border border-rose-100">
+                            0 words
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Post Text Area Container -->
+                <div class="p-6 flex-1 flex flex-col space-y-4">
+                    <!-- Title Segment Display -->
+                    <div>
+                        <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest block mb-1">Campaign Focus Category</label>
+                        <h3 id="post-category-title" class="text-lg font-bold text-slate-900 serif-font">Milestone Birthday Cakes</h3>
+                    </div>
+
+                    <!-- Main Text Box -->
+                    <div class="flex-1 flex flex-col">
+                        <div class="flex items-center justify-between mb-1">
+                            <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Editable Copy</label>
+                            <span class="text-[10px] text-emerald-600 font-bold uppercase"><i class="fa-solid fa-shield-halved mr-1"></i> Compliance Guard On</span>
+                        </div>
+                        <textarea id="post-textarea" oninput="calculateWords()" class="w-full flex-1 p-4 bg-slate-50 border border-slate-200 rounded-2xl text-sm text-slate-700 focus:ring-2 focus:ring-rose-500 focus:border-rose-500 focus:outline-none leading-relaxed resize-none font-sans" placeholder="Generating exquisite post copy..."></textarea>
+                    </div>
+
+                    <!-- Safety & Compliance Indicators -->
+                    <div class="grid grid-cols-2 gap-2 bg-slate-50 p-3 rounded-2xl border border-slate-100 text-[11px] text-slate-600">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-circle-check text-emerald-500"></i>
+                            <span>150-200 Word Limit</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-circle-check text-emerald-500"></i>
+                            <span>Exactly 10 Hashtags</span>
+                        </div>
+                        <div class="flex items-center space-x-2 col-span-2 border-t border-slate-200/60 pt-2 mt-1">
+                            <i class="fa-solid fa-link text-amber-500"></i>
+                            <span class="font-bold text-slate-700">Autolink: https://www.sweetmuse.com.hk/</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Bar -->
+                <div class="bg-slate-50 border-t border-slate-100 p-5 flex gap-3">
+                    <button onclick="copyPostToClipboard()" class="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl text-xs uppercase tracking-wider transition flex items-center justify-center space-x-2 shadow-sm">
+                        <i class="fa-solid fa-copy"></i>
+                        <span>Copy Post Text</span>
+                    </button>
+                    <button onclick="resetCurrentPost()" class="bg-white border border-slate-200 hover:bg-slate-50 text-slate-500 hover:text-slate-700 p-3 rounded-xl text-xs transition" title="Restore Original Text">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Column: Interactive 9:16 Prompt Poster Display (4 Cols) -->
+        <section class="lg:col-span-4 flex flex-col items-center space-y-5">
+            <div class="w-full flex items-center justify-between">
+                <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wider">Premium Visual Brief (9:16)</h3>
+                <span id="ai-status-tag" class="text-[10px] bg-amber-500 text-white font-bold px-3 py-1 rounded-full uppercase tracking-wider">Visual Setup Ready</span>
+            </div>
+
+            <!-- AR 9:16 Blueprint Sandbox Frame -->
+            <div class="infographic-container bg-slate-100 rounded-3xl shadow-xl overflow-hidden border border-slate-200/80 relative flex items-center justify-center premium-glow">
+                
+                <!-- Live SVG rendering -->
+                <svg id="infographic-svg" class="w-full h-full object-cover" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Dynamic layers injected via javascript -->
+                </svg>
+            </div>
+
+            <!-- Download Button -->
+            <div class="w-full max-w-[400px] grid grid-cols-2 gap-3">
+                <button onclick="downloadAsSVG()" class="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold py-3.5 px-4 rounded-xl text-xs transition flex items-center justify-center space-x-2 shadow-sm">
+                    <i class="fa-solid fa-file-image"></i>
+                    <span>Export SVG</span>
+                </button>
+                <button onclick="downloadAsPNG()" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3.5 px-4 rounded-xl text-xs transition flex items-center justify-center space-x-2 shadow-sm">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Download PNG</span>
+                </button>
+            </div>
+            
+            <p class="text-[10px] text-center text-slate-400 max-w-[340px] leading-relaxed">
+                Tip: Copy the high-fidelity prompt, paste directly into DALL-E 3 (ChatGPT Plus) for gorgeous, matching photo-realistic imagery, and save the exported card!
+            </p>
+        </section>
+    </main>
+
+    <!-- Custom Notification/Toast Overlay -->
+    <div id="toast-notif" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-950 text-white text-xs font-semibold px-5 py-4 rounded-2xl shadow-2xl flex items-center space-x-3 border border-slate-800">
+            <span class="p-2 bg-emerald-500/20 text-emerald-400 rounded-xl"><i class="fa-solid fa-circle-check text-base"></i></span>
+            <span id="toast-message">Success! Prompt copied.</span>
+        </div>
+    </div>
+
+    <!-- Content Core Logic Sandbox & Databases -->
+    <script>
+        // High-end, hyper-detailed ChatGPT / DALL-E 3 prompt formulas for each of the 18 categories.
+        const CAMPAIGN_DATABASE = [
+            {
+                id: "milestone-birthday",
+                name: "Milestone Birthday Cakes",
+                theme: "gold",
+                graphicType: "milestone",
+                metaTags: ["85mm Lens", "Studio Lighting", "Gold Foil Details"],
+                aiPrompt: "Luxury editorial food photography of an ultra-premium multi-tiered milestone birthday cake celebrating a golden jubilee. The cake features flawless white fondant, exquisite handmade edible gold leaf cascades, delicate sugar-sculpted white orchids, and a modern minimalist gold topper. Photographed on a warm, rich charcoal-grey marble surface with professional side-lighting, shallow depth of field, 85mm lens, f/2.8, creating soft cinematic shadows, high-end luxury patisserie style.",
+                postTemplate: `Stop scrolling! 🛑 Is a birthday really a milestone if the cake doesn't make everyone gasp?
+
+As a master dessert artisan with over 20 years of crafting premium celebrations, I know that hitting a major age is not just another party—it's your legacy in the spotlight. Whether you are welcoming a roaring 30th, a fabulous 50th, or a golden 80th, you deserve a centerpiece that tells your life's incredible story. 
+
+Imagine custom-sculpted sugar details, decadent layers of rich moist sponge, and premium flavors tailored completely to your personality. We design cakes that don't just sit on a dessert table; they act as the ultimate conversation starter and a spectacular memory in the making. Let's make your next milestone beautifully unforgettable!
+
+Which major birthday milestone is coming up next in your family? Drop the age below, hit share to inspire someone planning a party, and comment your dream flavor to start custom designing! 🎂✨
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#MilestoneBirthday #CustomCakes #BirthdayCakeDesign #SweetMuseHK #DessertArtistry #CakeInspiration #LuxuryCakes #CelebrateInStyle #HongKongBakery #BespokeDesserts`,
+                infographic: {
+                    title: "MILESTONE CAKES",
+                    subtitle: "Crafting Life's Great Chapters",
+                    f1: "Premium Bespoke Details",
+                    f2: "20+ Years Custom Design",
+                    f3: "Luxury Edible Sugar Artistry"
+                }
+            },
+            {
+                id: "animal-cakes",
+                name: "Animal Cakes",
+                theme: "rose",
+                graphicType: "animal",
+                metaTags: ["Macro Shot", "Soft Texture", "Realistic Details"],
+                aiPrompt: "Professional editorial food photography of an ultra-realistic, adorable baby panda cake sitting in a luxury patisserie display. The cake has hyper-detailed, soft-textured buttercream fur, meticulously sculpted fondant paws and eyes, surrounded by delicate edible sugar bamboo shoots on a clean matte ceramic platter. Elegant, soft studio lighting with warm highlights, captured with a high-end macro lens, shallow depth of field, pristine luxury bakery aesthetic.",
+                postTemplate: `Warning: This post contains extreme sweetness! 🐾 Can you believe this adorable creature is actually a delicious gourmet cake?
+
+With over two decades of professional baking, I can confidently tell you that animal cakes are the absolute champion of party smiles. Whether it’s a hyper-realistic puppy cake, a playful safari lion, or a magical pastel unicorn, these handcrafted masterpieces bring pure magic to both children and adults.
+
+We use only the finest natural ingredients to ensure that the taste is just as magnificent as the visual design. Every feather, scale, and patch of soft fur is meticulously sculpted from premium fondant or piped with light, silky buttercream. Don’t settle for simple supermarket pastries when you can have a custom showstopper!
+
+What is your absolute favorite animal of all time? Let us know in the comments, share this post with animal lovers, and like for more amazing custom baking reveals! 🦁🍰
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#AnimalCakes #CustomCakes #KidsBirthdayCake #SweetMuseHK #CreativeBaking #FondantArt #CakeSculpting #InstaCakes #HongKongDesserts #NoveltyCakes`,
+                infographic: {
+                    title: "ANIMAL CREATIONS",
+                    subtitle: "Adorably Delicious Artistry",
+                    f1: "Hand-sculpted Characters",
+                    f2: "100% Edible Organic Ingredients",
+                    f3: "Vibrant & Playful Designs"
+                }
+            },
+            {
+                id: "boys-cakes",
+                name: "Boys’ Cakes",
+                theme: "violet",
+                graphicType: "boys",
+                metaTags: ["Cosmic Aesthetic", "Spun Sugar", "Metallic Sheen"],
+                aiPrompt: "Spectacular high-end custom space-themed birthday cake for an editorial magazine. A sleek, metallic-sheen edible sugar rocket ship is blasting off from the top tier, leaving a trail of soft, spun-sugar nebula clouds. The base is covered in deep midnight-blue satin ice fondant with hand-painted cosmic constellations in shimmering edible gold and violet dust. Clean studio spotlighting, rich shadows, professional gourmet photography, ultra-crisp details.",
+                postTemplate: `Fuel your imagination! 🏎️ Ready to elevate your boy’s big celebration with a high-octane custom masterpiece?
+
+Having designed celebration cakes for over 20 rewarding years, I’ve discovered the key to a boy's heart: bringing his favorite passions to life in delicious detail! From sleek racecars and action-packed superhero emblems to massive construction trucks and futuristic space adventures, we build cakes that inspire pure wonder.
+
+Every design is custom-built with rich, premium fillings and light sponges that kids and adults adore. This is not just a cake; it’s an interactive centerpiece that sets the entire theme of his special day. Give your champion a memorable birthday that he will talk about for years to come!
+
+What theme is your little champion currently obsessed with? Share his favorites in the comments below, pass this on to other moms planning a party, and hit like! 🎮🎂
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#BoysCakes #SuperheroCake #BirthdayBoy #SweetMuseHK #ThemeCakes #BespokeBaking #CustomCakeHK #KidsParties #CreativeCakes #DessertStudio`,
+                infographic: {
+                    title: "BOYS' ADVENTURE",
+                    subtitle: "High-Energy Birthday Designs",
+                    f1: "Action-Packed Themes",
+                    f2: "Kid-Approved Gourmet Flavors",
+                    f3: "Robust & Dynamic Sculpting"
+                }
+            },
+            {
+                id: "cupcakes",
+                name: "Cupcakes",
+                theme: "rose",
+                graphicType: "cupcake",
+                metaTags: ["High-Key Glow", "Swiss Meringue", "Brass Accent"],
+                aiPrompt: "A luxury editorial display of artisanal gourmet cupcakes arranged on a tiered brass and white marble cake stand. Each cupcake features a perfect, towering swirl of silk-smooth champagne-infused Swiss meringue buttercream, dusted with edible 24k gold flakes and topped with a single, highly detailed hand-painted sugar rose. Soft, airy, high-key lighting, elegant pastel Parisian salon background, shallow depth of field, captured on medium format camera.",
+                postTemplate: `Who said tiny treats can't steal the entire spotlight? 🧁 Let me share a secret about these perfect little bundles!
+
+After 20+ years of pastry artistry, I can guarantee that bespoke cupcakes are the absolute ultimate crowd-pleaser. They are gorgeous, individually portioned masterpieces that allow you to mix and match premium flavors effortlessly, ensuring every guest gets their absolute favorite bite.
+
+From velvet chocolate fudge to airy vanilla bean, topped with delicate swirls of luxurious Swiss meringue buttercream and edible gold-leaf, these bite-sized luxuries fit perfectly into corporate events, bridal showers, or cozy family parties. They are easy to serve, completely customized, and visually dazzling!
+
+What is your absolute dream cupcake flavor combination? Tell us in the comments, share this post with your dessert squad, and give us a like to show some sweet love! 🧁✨
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#GourmetCupcakes #BespokeDesserts #BiteSizedLuxury #SweetMuseHK #CupcakeArt #DessertTables #PastryChef #PartyDesserts #CupcakesOfInstagram #HongKongBakery`,
+                infographic: {
+                    title: "GOURMET CUPCAKES",
+                    subtitle: "Bite-Sized Luxury Treats",
+                    f1: "Custom Mix & Match Flavors",
+                    f2: "Artisan Buttercream Swirls",
+                    f3: "Perfect for Corporate & Parties"
+                }
+            },
+            {
+                id: "fun-cakes",
+                name: "Fun Cakes",
+                theme: "emerald",
+                graphicType: "fun",
+                metaTags: ["Gravity-Defying", "Isomalt Glass", "Pastel Art"],
+                aiPrompt: "An extraordinary, gravity-defying luxury novelty cake designed as a whimsical, high-fashion floating tea party. A highly detailed edible sugar teapot is suspended in mid-air, pouring a continuous stream of clear, amber-colored sugar isomalt glass 'tea' into a perfectly sculpted porcelain-style cake cup below. Vibrant pastel color palette, immaculate fondant work, clean studio backdrop with sophisticated cinematic lighting, award-winning pastry art portfolio piece.",
+                postTemplate: `Get ready to laugh, celebrate, and eat cake! 🤪 Who says luxury custom desserts have to be serious?
+
+As a seasoned dessert designer with 20+ years of handcrafting sweet joy, my favorite projects are "Fun Cakes." These are the whimsical, gravity-defying, humorous, and delightfully quirky creations that perfectly capture an inside joke, a funny hobby, or a wild imagination!
+
+Think spilling beer mug cakes, giant burgers made entirely of sweet layers, or hilarious cartoon scenes. These custom cakes break all rules of traditional baking to deliver laughter and surprise first, followed by a delicious melt-in-your-mouth flavor experience that keeps the party talking.
+
+What’s the funniest cake concept you've ever imagined? Share your hilarious ideas below, send this to that friend who is always pulling pranks, and smash the like button! 🎉🎂
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#FunCakes #NoveltyCakes #WhimsicalBaking #SweetMuseHK #CreativeCakes #QuirkyDesserts #BespokeBaking #CakeDesign #HumorousCakes #CelebrationVibes`,
+                infographic: {
+                    title: "FUN & WHIMSICAL",
+                    subtitle: "Unleashing Pure Sweet Joy",
+                    f1: "Gravity-Defying Sculptures",
+                    f2: "Hilarious Personalizations",
+                    f3: "Irresistibly Rich Recipes"
+                }
+            },
+            {
+                id: "kids-cakes",
+                name: "Kids’ Cakes",
+                theme: "rose",
+                graphicType: "kids",
+                metaTags: ["Soft Bokeh", "Ethereal Glow", "Watercolor Fondant"],
+                aiPrompt: "A magical, high-end fairytale castle cake captured in an elegant editorial style. The towers are sculpted with soft, dreamy pastel-lavender and mint-green fondant, featuring delicate hand-painted edible watercolor vines, tiny gold-leaf windows, and miniature sugar-sculpted woodland creatures around the base. Soft, ethereal warm glow lighting, misty-soft background, high-end children's celebration masterpiece.",
+                postTemplate: `Witness the magic of pure childhood wonder! 🎈 Can you remember the excitement of blowing out your childhood candles?
+
+Having crafted custom kids' cakes for over 20 years, nothing warms my heart more than seeing a child's eyes light up when they see their favorite fantasy world rendered in cake form. From princess castles and fairy forests to dinosaur dig sites and undersea kingdoms, the possibilities are infinite.
+
+Our child-focused recipes prioritize natural, premium ingredients, keeping the sweetness perfectly balanced while delivering exceptionally moist, healthy, and delicious bites. We create interactive visual landmarks that make your child feel like the true star of the day.
+
+What magical world does your child want to explore for their next birthday? Drop their ideas below, share with other parents, and hit like to spread the magic! 🦄🦕
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#KidsCakes #ChildrensParties #CustomBaking #SweetMuseHK #MagicalCakes #HealthyBaking #BirthdaySpirits #HongKongMoms #ChildhoodMagic #BespokeCakes`,
+                infographic: {
+                    title: "KIDS' FANTASY",
+                    subtitle: "Where Dreams Become Edible",
+                    f1: "Kid-Safe Premium Ingredients",
+                    f2: "Vibrant Hand-Painted Details",
+                    f3: "Tailored to Their Fantasies"
+                }
+            },
+            {
+                id: "ladies-sexy-cakes",
+                name: "Ladies’ and Sexy Cakes",
+                theme: "violet",
+                graphicType: "sexy",
+                metaTags: ["High Fashion", "Gloss Metallic", "Editorial Mood"],
+                aiPrompt: "Ultra-glamorous, high-fashion editorial showcase of a luxury celebration cake. On top sits a hyper-realistic, hand-sculpted edible sugar stiletto heel with shimmering diamond-dusted soles, next to a quilted designer handbag cake with metallic gold clasps and sugar pearl chains. Flawless blush-pink and deep black satin-finish fondant. Professional studio lighting with sharp glamorous reflections, dark minimalist studio background.",
+                postTemplate: `Ooh la la! 💋 Who is ready to celebrate in ultimate style, glamour, and a touch of delicious sass?
+
+Over my 20-year career as a premium cake designer, I’ve helped craft some of the most fabulous, glamorous, and cheeky custom cakes for bachelorette parties, milestone ladies' nights, and major birthdays. Whether you want sleek high-fashion designer handbag cakes, elegant corset styling, or fun, spicy designs, we make them spectacular.
+
+These designs balance premium artistic elegance with playfulness. Rich fillings, exquisite sugar heels, and shimmering edible pearls make these cakes the undisputed star of any ladies' gathering. Celebrate your gorgeous self or your best girlfriend with a masterpiece!
+
+Are you planning a glamorous ladies' night or a cheeky bachelorette? Tell us your dream design concept below, tag your best girlfriends, and share the love! 🥂👠
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#LadiesCakes #BacheloretteCake #GlamourBaking #SweetMuseHK #FashionCakes #AdultBirthday #SexyCakes #GourmetArt #GirlsNightOut #CelebrationDesign`,
+                infographic: {
+                    title: "GLAMOUR & STYLE",
+                    subtitle: "Fabulous & Cheeky Masterpieces",
+                    f1: "High-Fashion Sugar Artwork",
+                    f2: "Sophisticated Shimmer Finish",
+                    f3: "Perfect for Bachelorettes & VIPs"
+                }
+            },
+            {
+                id: "musical-cakes",
+                name: "Musical Cakes",
+                theme: "gold",
+                graphicType: "musical",
+                metaTags: ["Ebony Polish", "Spotlight Contrast", "Cinematic Styling"],
+                aiPrompt: "A sophisticated, high-end musical tribute cake of unmatched elegance. A sleek, polished-ebony edible sugar grand piano with incredibly precise, individually cut ivory-and-gold sugar keys is perched atop a dark marble-patterned fondant cylinder. Fine musical notes and gold-leaf treble clefs wrap around the sides. Dramatic, moody spotlighting from the side, deep shadows, cinematic food styling, luxury gallery look.",
+                postTemplate: `Strike a chord! 🎵 Can you hear the delicious harmony of design and exquisite flavor?
+
+As a master dessert artisan with over two decades of baking experience, I love bringing the beautiful world of music into the pastry realm. Whether it's a realistic custom electric guitar, a classical grand piano with delicate hand-crafted sugar keys, or retro vinyl records spinning on a sweet turntable, we make design sing!
+
+Perfect for conductors, rock stars, music students, or lifelong audiophiles, these cakes combine structural baking excellence with precise musical details. We ensure that your favorite instrument tastes as rich, deep, and harmonious as your favorite symphony.
+
+What instrument or musical style describes your life's soundtrack? Type it below, share this with the most talented musicians in your life, and like for daily art! 🎸🎹
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#MusicalCakes #GuitarCake #RetroVinyl #SweetMuseHK #AudiophileLife #ArtisanBaking #CustomCakeDesign #PianoCakes #SoundtrackOfLife #EdibleInstruments`,
+                infographic: {
+                    title: "MUSICAL HARMONY",
+                    subtitle: "Exquisite Instrument Replicas",
+                    f1: "Precise Sugar-Art Details",
+                    f2: "Sleek Hand-Painted Metallics",
+                    f3: "A Symphony of Premium Flavors"
+                }
+            },
+            {
+                id: "sports-cakes",
+                name: "Sports Cakes",
+                theme: "emerald",
+                graphicType: "sports",
+                metaTags: ["High Contrast", "Velvet Micro-Sponge", "Gala Styling"],
+                aiPrompt: "A luxury, executive-level sports championship cake designed for an elite gala. Features a hyper-realistic, textured soccer ball crafted from premium white-and-black matte fondant, resting on a manicured turf of edible velvet micro-sponge cake moss, highlighted with a sculpted 24k gold champion shield. Dynamic side lighting, high contrast, clean premium food photography, cinematic composition.",
+                postTemplate: `Score the ultimate winning point! 🏆 Is your champion ready for a custom celebration cake that is an absolute slam dunk?
+
+Throughout my 20+ years of custom baking, sports-themed cakes have remained one of the most exciting ways to celebrate dedication and passion. Whether it is a perfectly textured basketball, a golf green with custom sugar clubs, a high-fidelity football jersey, or a modern fitness cake, we capture the thrill of the game!
+
+Every element is handcrafted from high-quality, delicious ingredients, ensuring the cake delivers a world-class taste performance. Celebrate victories, tournament wins, or your super-fan’s big birthday with an epic centerpiece that scores high!
+
+What is your absolute favorite sport or team? Shout them out in the comments below, share this with your teammates, and smash like for more victory inspiration! ⚽🛡️
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#SportsCakes #WinnerCircle #CustomBaking #SweetMuseHK #SlamDunkCake #GolfCakes #ActiveLife #ChampionCelebrations #PastryMastery #GourmetSport`,
+                infographic: {
+                    title: "CHAMPION SPORTS",
+                    subtitle: "Victory in Every Single Layer",
+                    f1: "Authentic Athletic Texturing",
+                    f2: "Custom Team Colors & Logos",
+                    f3: "Perfect For Major Tournament Wins"
+                }
+            },
+            {
+                id: "tiered-wedding",
+                name: "Tiered and Wedding Cakes",
+                theme: "rose",
+                graphicType: "wedding",
+                metaTags: ["Bridal Lighting", "Cascade Sugar Flowers", "Royal Lace"],
+                aiPrompt: "A breathtaking, majestic four-tier royal wedding cake of absolute luxury. Features cascading, hyper-realistic sugar-sculpted white gardenias and blush roses flowing down the side, combined with intricate hand-piped royal icing lace borders and delicate pearl-beading. Set against a softly blurred background of a warm-lit luxury wedding hall with glowing crystal chandeliers. Soft, romantic focus, editorial bridal magazine style.",
+                postTemplate: `Say 'I Do' to the cake of your absolute dreams! 💍 Has there ever been a love story as sweet as yours?
+
+With over 20 years of bespoke wedding cake design experience, I know that your wedding cake is more than a dessert—it's the magnificent center of your reception, a symbol of your sweet future, and your first joint masterpiece. From grand multi-tiered floral wonders to sleek modern minimalist designs, we bring your vision to life.
+
+Every tier can feature distinct, luxurious flavor profiles to suit all your distinguished guests. Handcrafted sugar lace, cascading delicate sugar flowers, and glowing gold accents are sculpted to reflect your exact theme and personality. 
+
+How many tiers are you dreaming of for your big day? Share your ultimate wedding ideas below, share this with a beautiful bride-to-be, and like to support romance! 👰🤵
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#WeddingCakes #TieredCakes #LuxuryBridal #SweetMuseHK #CustomWeddingCake #SugarFlowers #BridalInspiration #BespokeBaking #ElegantWeddings #HongKongBrides`,
+                infographic: {
+                    title: "TIERED WEDDINGS",
+                    subtitle: "Elegant Symbols of Lifelong Love",
+                    f1: "Stately Multi-Tier Structure",
+                    f2: "Hand-Sculpted Edible Lace",
+                    f3: "A Unique Flavor For Every Tier"
+                }
+            },
+            {
+                id: "corporate-anniversary",
+                name: "Corporate Anniversary Cakes",
+                theme: "gold",
+                graphicType: "corporate",
+                metaTags: ["Architectural Tiers", "Executive Slate-Navy", "Logo Plaque"],
+                aiPrompt: "An imposing, architectural corporate anniversary masterpiece of elite branding. Sleek, sharp geometric tiers finished in a matte slate-grey and deep navy satin-wrap, decorated with clean-cut edible gold leaf lines and a flawless, custom sugar plaque featuring a company logo. Standing on a polished dark obsidian stone base, clean professional executive-style lighting, dramatic minimalist corporate aesthetic.",
+                postTemplate: `Celebrate business milestones in grand, premium taste! 🏢 Is your company celebrating a major year of industry-shaping success?
+
+Having partnered with leading businesses for over 20 years, I understand that corporate milestones demand professional excellence and flawless branding. Our bespoke corporate anniversary cakes are engineered to represent your business legacy, corporate colors, and future ambitions in striking edible art.
+
+From grand multi-tiered designs featuring custom edible logo transfers to sleek minimalist styles that command attention in VIP ballrooms, we deliver elite taste and design. Elevate your brand perception with a luxury cake that leaves staff and shareholders in absolute awe.
+
+How many years of success is your company celebrating this quarter? Leave your milestone year in the comments, share to inspire your HR team, and like! 📈🎉
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#CorporateAnniversary #BusinessMilestone #B2BCatering #SweetMuseHK #BrandActivation #LogoCakes #LuxuryCorporate #CustomBakingHK #CorporateEvents #SuccessCelebration`,
+                infographic: {
+                    title: "CORPORATE MILESTONES",
+                    subtitle: "Flawless Branding & Elite Taste",
+                    f1: "Precision Edible Logos",
+                    f2: "Designed For Grand Venues",
+                    f3: "Polished Executive Visual Styling"
+                }
+            },
+            {
+                id: "boss-birthday",
+                name: "Boss Birthday Cakes",
+                theme: "gold",
+                graphicType: "boss",
+                metaTags: ["Leather Stitch Detail", "Office Warm Ambient", "Gourmet Shading"],
+                aiPrompt: "An executive-grade luxury boss celebration cake of supreme sophistication. The cake mimics a premium leather suitcase with hand-painted stitching, complete with a sculpted edible sugar gold watch and an elegant fountain pen resting on top. Rich mahogany-colored fondant finish. Soft, warm-toned office-glen wood backdrop with subtle side lighting, high-end food photography.",
+                postTemplate: `Show some executive appreciation! 👔 Want to be the office hero by ordering the ultimate custom cake for your boss?
+
+As an expert pastry chef for over 20 years, I’ve helped teams design outstanding, highly personalized cakes that strike the perfect balance between professional respect and fun celebration. Whether your boss is a coffee enthusiast, a fitness buff, or a dedicated leader, we bring their character to the table.
+
+Our bespoke recipes ensure top-tier gourmet flavor that will impress the entire executive board, featuring rich chocolate truffles, organic vanilla bean, or light fruit infusions. This is the perfect way to build office morale and toast to leadership success.
+
+Is your boss's birthday coming up on the calendar? Comment their main hobby or favorite flavor below, share this with your work group chat, and hit that like button! 💼🍰
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#BossBirthday #OfficeCatering #WorkplaceVibes #SweetMuseHK #TeamSpirit #CustomBaking #ExecutiveCakes #CorporateCulture #MoraleBooster #ProfessionalCelebrations`,
+                infographic: {
+                    title: "LEADERSHIP CAKES",
+                    subtitle: "Executive Level Dessert Styling",
+                    f1: "Taste Profiles Fitting for VIPs",
+                    f2: "Custom Profession Themes",
+                    f3: "Unites Teams and Executive Boards"
+                }
+            },
+            {
+                id: "success-milestone",
+                name: "Success Milestone Cakes",
+                theme: "gold",
+                graphicType: "success",
+                metaTags: ["Marbleized Fondant", "Trophy Sugarcraft", "Halo Backlight"],
+                aiPrompt: "An inspiring, high-end success milestone cake celebrating ultimate achievement. Atop a clean white-and-gold marbleized fondant tier sits a magnificent, hand-sculpted 24k gold sugar trophy cup overflowing with delicate edible gold dust and sparkling sugar stars. Editorial styling, crisp details, soft backlighting creating a glowing halo effect, high-end pastry achievement portfolio.",
+                postTemplate: `A toast to absolute victory! 🏆 Have you recently secured that dream promotion, completed a degree, or hit a life-changing goal?
+
+For more than 20 years, I’ve had the high honor of baking for individuals and teams standing on the precipice of greatness. A success milestone cake is a physical monument to your hard work, sacrifice, and ultimate achievement. Why not reward your journey with pure luxury?
+
+From custom gold-dusted trophy toppers to elegant graduation designs and key-to-success motifs, we sculpt your triumph into edible art. Our ultra-premium fillings and moist, delicate sponges ensure that victory tastes sweeter than you ever imagined.
+
+What incredible milestone or goal are you currently chasing with all your heart? Drop it in the comments, share to declare your goals, and like this post! 🌟🎓
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#SuccessMilestones #GoalAchieved #GraduationCakes #SweetMuseHK #TrophyCake #LuxuryBaking #CelebrateSuccess #MilestoneMoments #ArtisanCakes #InspiringDesserts`,
+                infographic: {
+                    title: "TRIUMPH & SUCCESS",
+                    subtitle: "Honoring Hard Work & Goals",
+                    f1: "Handmade Edible Golden Trophies",
+                    f2: "Perfect For Graduations & Promotions",
+                    f3: "Symbol of Your Inspiring Journey"
+                }
+            },
+            {
+                id: "staff-engagement",
+                name: "Staff Engagement Desserts",
+                theme: "emerald",
+                graphicType: "staff",
+                metaTags: ["Assorted Platter", "Emerald and Gold Accent", "Corporate Bright Lighting"],
+                aiPrompt: "An exquisite corporate celebration dessert platter featuring a luxury assortment of gourmet cake pops, colorful macaron towers, and elegant shot-glass desserts, all arranged on a polished brass tray. The color scheme is a professional palette of emerald green, gold, and white. Clean, bright executive lounge setting, soft daylight, professional corporate event catering photography.",
+                postTemplate: `Happy staff, thriving business! 🍩 Want to know the secret to building an incredibly engaged, happy, and loyal workplace?
+
+After 20 years of supplying custom dessert solutions to leading companies, I can tell you that the quickest path to staff appreciation is through their sweet tooth! Staff engagement desserts, customized cupcake platters, and logo pastries build culture, spark laughter, and foster collaboration.
+
+Whether it’s celebrating a team-building day, welcoming new hires, or wrapping up a tough quarter, corporate-branded desserts create a relaxed space for teammates to connect and feel deeply valued. Our desserts are as delicious as they are visual!
+
+How does your company celebrate team victories and hard work? Drop your office traditions below, share this with your HR manager, and give this post a big like! 🍪🤝
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#StaffEngagement #CompanyCulture #OfficePerks #SweetMuseHK #CorporateBaking #TeamBonding #EmployeeAppreciation #GourmetPlatters #SweetWorkplace #WorkCulture`,
+                infographic: {
+                    title: "STAFF ENGAGEMENT",
+                    subtitle: "Building Workplace Culture with Sweets",
+                    f1: "Platter Sharing Custom Cups",
+                    f2: "Boosts Team Morale & Collaboration",
+                    f3: "Custom Brand Colours & Messages"
+                }
+            },
+            {
+                id: "vip-events",
+                name: "VIP Event Cakes",
+                theme: "violet",
+                graphicType: "vip",
+                metaTags: ["Avant-Garde Sculpture", "Velvet Coating", "Art Museum Vibe"],
+                aiPrompt: "An avant-garde, museum-worthy sculptural VIP event cake of extraordinary modern design. The cake features abstract, gravity-defying geometric arches finished in textured platinum, charcoal, and deep amethyst-violet velvet coatings. Accented with dramatic shards of edible gold sugar glass. Photographed in high-contrast gallery spotlighting, dark moody backdrop, high-fashion gourmet art.",
+                postTemplate: `Red carpet ready! ✨ How do you impress elite guests who have already seen and tasted everything?
+
+As a specialty dessert designer with over 20 years of experience, I’ve engineered custom cakes for high-profile galas and ultra-exclusive VIP gatherings. For these elite occasions, a standard cake won't do—you need an absolute avant-garde masterpiece that acts as high art.
+
+We utilize advanced baking techniques, dramatic textures, shimmering metallic gilding, and structural marvels to design cakes that leave a lasting impression of exclusivity and refined taste. Every bite features complex, premium flavor profiles suited for VIP gourmands.
+
+What details make an event feel truly VIP and luxurious to you? Share your ideas in the comments, share this post with event coordinators, and give us a like! 🌟🎩
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#VIPEvents #LuxuryGalas #ExclusiveCakes #SweetMuseHK #AvantGardeBaking #EliteCatering #ArtOfDessert #RedCarpetCake #BespokeLuxury #GalaPlanning`,
+                infographic: {
+                    title: "VIP DESSERT ART",
+                    subtitle: "Exquisite Avant-Garde Sculpting",
+                    f1: "High-Texture Luxury Gilding",
+                    f2: "Complex Gourmet Flavors",
+                    f3: "Designed for High-Profile Galas"
+                }
+            },
+            {
+                id: "product-launches",
+                name: "Product Launches",
+                theme: "emerald",
+                graphicType: "launch",
+                metaTags: ["Translucent Glass Look", "Fragrance Silhouette", "Commercial Spotlight"],
+                aiPrompt: "A jaw-dropping, high-fidelity edible product replica cake designed for a luxury perfume launch. The cake is sculpted into a flawless, translucent-looking crystal glass bottle with an intricate golden cap, sitting on a base of edible rose-petal silk fondant. Studio commercial lighting, ultra-sharp focus, professional brand activation showcase photography, stunning realism.",
+                postTemplate: `Make your brand launch completely unforgettable! 🚀 Did you know that a custom edible replica of your product can drive massive viral social media reach?
+
+With over 20 years of partnering with creative brand managers, I’ve seen how product-inspired cakes capture media attention like nothing else. From sugar replicas of premium perfume bottles to custom car launches, we bring your product to life in breathtaking, delicious detail!
+
+Make your next media photo-op stand out with a custom centerpiece that tastes as exceptional as your new product. Aligning perfectly with your exact branding guidelines, color codes, and ethos, our custom bakes guarantee that your launch makes a sweet splash.
+
+What incredible new product is your company launching next? Tell us your industry in the comments, share to spark your marketing team’s creativity, and like! 📈🎉
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#ProductLaunch #BrandActivation #ViralMarketing #SweetMuseHK #MarketingStrategy #LogoCakes #CreativeBranding #PublicRelations #BespokeBaking #LaunchDay`,
+                infographic: {
+                    title: "BRAND LAUNCHES",
+                    subtitle: "Drive Viral Engagement with Sugar",
+                    f1: "High-Fidelity Product Replicas",
+                    f2: "Perfect Media Photo-Op Highlight",
+                    f3: "Brand Guideline & Pantone Matched"
+                }
+            },
+            {
+                id: "media-events",
+                name: "Media Events",
+                theme: "violet",
+                graphicType: "media",
+                metaTags: ["High-Key Studio", "Sculptural Spirals", "Social Media Frame"],
+                aiPrompt: "An incredibly photogenic, vibrant press event cake designed to captivate influencers. Features bold, modern color-blocking in neon coral, metallic gold, and clean teal, topped with dynamic, sculptural sugar spirals and edible print camera lens motifs. Crisp, bright high-key lighting, clean minimalist backdrop, high social-media-ready visual appeal.",
+                postTemplate: `Lights, camera, cake! 📸 Is your next press event visually designed to dominate social media feeds?
+
+With over two decades of professional experience, I’ve learned that media and press events run on powerful, jaw-dropping visuals. Our bespoke media cakes are designed specifically to act as the ultimate focal point for photographers, journalists, and top influencers.
+
+Featuring clean structural lines, bold branding, and mesmerizing finishes, these centerpieces guarantee massive social media shares and high press recall. And when the cameras go down, the delicious taste of our premium recipes leaves everyone in attendance smiling.
+
+How do you make your brand events truly shareable on social media? Share your PR tips in the comments below, pass this on to your agency, and hit like! 🎤🍰
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#MediaEvents #PressConferences #InfluencerMarketing #SweetMuseHK #PRIdeas #ShareableDesserts #B2BMarketing #CustomBaking #EventPlannersHK #ViralVisuals`,
+                infographic: {
+                    title: "PRESS & MEDIA",
+                    subtitle: "Engineered for Massive Press Appeal",
+                    f1: "Highly Photogenic Visual Focal Points",
+                    f2: "Satisfies Influencers & Journalists",
+                    f3: "Bold Custom Creative Modeling"
+                }
+            },
+            {
+                id: "annual-dinners",
+                name: "Annual Dinners",
+                theme: "gold",
+                graphicType: "dinner",
+                metaTags: ["Golden Sequin Gradient", "Grand Ballroom Background", "Warm Gala Lights"],
+                aiPrompt: "A magnificent four-tier corporate gala dinner cake. Featuring a majestic gradient from midnight black to warm glowing gold, wrapped in delicate edible gold sequins that catch the light like a luxury evening gown. Set against a beautifully blurred background of a grand ballroom dinner. Warm, festive cinematic lighting, luxury corporate event masterpiece.",
+                postTemplate: `Celebrate a year of collective hard work and triumph! 🥂 Is your team ready to toast at the annual company dinner?
+
+Having provided grand dessert centerpieces for premium corporate annual dinners for over 20 glorious years, I know exactly how to make your gala dinner unforgettable. A grand, multi-tiered corporate cake serves as the physical anchor for your evening’s celebration, reflecting team unity and shared success.
+
+Designed to feed large crowds without sacrificing gourmet quality, our tiered cakes feature majestic styling that aligns with your dinner theme. Let’s create a sweet, memorable landmark for your team to cut during the climax of the evening!
+
+What is the theme of your upcoming corporate annual gala? Share your dinner plans in the comments, share this with your organizing committee, and hit like! 👔🏢
+
+Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
+
+#AnnualDinners #CorporateGala #CompanyCelebration #SweetMuseHK #TeamMilestones #YearEndParty #CustomBaking #GrandCakes #CateringHK #BusinessCulture`,
+                infographic: {
+                    title: "ANNUAL DINNERS",
+                    subtitle: "Grand Centerpieces for Gala Dinners",
+                    f1: "Scalable To Feed Massive Crowds",
+                    f2: "Polished Corporate Theme Adaptation",
+                    f3: "The Ultimate Team Photo-Op Climax"
+                }
+            }
+        ];
+
+        // Theme Definitions (Colors & Gradients for High-Res SVG rendering)
+        const THEME_PRESETS = {
+            rose: {
+                bgGradStart: "#FFF3F4",
+                bgGradMid: "#FFE4E6",
+                bgGradEnd: "#FECDD3",
+                accentColor: "#F43F5E",
+                accentGrad: "url(#roseMetallic)",
+                textColor: "#881337",
+                textColorLight: "#BE123C",
+                borderColor: "#FB7185",
+                badgeBg: "#FFE4E6",
+                badgeText: "#9F1239",
+                glassBg: "rgba(255, 255, 255, 0.94)",
+                glassBorder: "rgba(244, 63, 94, 0.35)",
+                shadowColor: "rgba(244, 63, 94, 0.2)"
+            },
+            gold: {
+                bgGradStart: "#FCF9F0",
+                bgGradMid: "#FEF08A",
+                bgGradEnd: "#FCD34D",
+                accentColor: "#D97706",
+                accentGrad: "url(#goldMetallic)",
+                textColor: "#78350F",
+                textColorLight: "#B45309",
+                borderColor: "#F59E0B",
+                badgeBg: "#FEF9C3",
+                badgeText: "#854D0E",
+                glassBg: "rgba(255, 254, 250, 0.94)",
+                glassBorder: "rgba(217, 119, 6, 0.35)",
+                shadowColor: "rgba(217, 119, 6, 0.2)"
+            },
+            emerald: {
+                bgGradStart: "#F0FDF4",
+                bgGradMid: "#DCFCE7",
+                bgGradEnd: "#A7F3D0",
+                accentColor: "#16A34A",
+                accentGrad: "url(#emeraldMetallic)",
+                textColor: "#14532D",
+                textColorLight: "#15803D",
+                borderColor: "#34D399",
+                badgeBg: "#DCFCE7",
+                badgeText: "#166534",
+                glassBg: "rgba(255, 255, 255, 0.94)",
+                glassBorder: "rgba(22, 163, 74, 0.35)",
+                shadowColor: "rgba(22, 163, 74, 0.15)"
+            },
+            violet: {
+                bgGradStart: "#FAF5FF",
+                bgGradMid: "#F3E8FF",
+                bgGradEnd: "#D8B4FE",
+                accentColor: "#9333EA",
+                accentGrad: "url(#violetMetallic)",
+                textColor: "#581C87",
+                textColorLight: "#7E22CE",
+                borderColor: "#C084FC",
+                badgeBg: "#F3E8FF",
+                badgeText: "#6B21A8",
+                glassBg: "rgba(255, 255, 255, 0.94)",
+                glassBorder: "rgba(147, 51, 234, 0.35)",
+                shadowColor: "rgba(147, 51, 234, 0.2)"
+            }
+        };
+
+        // App State
+        let currentIdx = 0;
+        let selectedTheme = "rose";
+
+        window.onload = function() {
+            populateCategoryDropdown();
+            loadCategory(0);
+        };
+
+        function populateCategoryDropdown() {
+            const dropdown = document.getElementById("category-dropdown");
+            dropdown.innerHTML = "";
+            CAMPAIGN_DATABASE.forEach((item, index) => {
+                const opt = document.createElement("option");
+                opt.value = index;
+                opt.textContent = item.name;
+                dropdown.appendChild(opt);
+            });
+
+            dropdown.addEventListener("change", (e) => {
+                loadCategory(parseInt(e.target.value));
+            });
+        }
+
+        function loadCategory(index) {
+            currentIdx = index;
+            const categoryData = CAMPAIGN_DATABASE[index];
+            
+            // Set fields
+            document.getElementById("category-dropdown").value = index;
+            document.getElementById("post-category-title").textContent = categoryData.name;
+            document.getElementById("post-textarea").value = categoryData.postTemplate;
+            document.getElementById("current-index-badge").textContent = `${index + 1} / ${CAMPAIGN_DATABASE.length}`;
+            
+            // Sync default customization overrides
+            document.getElementById("info-custom-headline").value = categoryData.infographic.title;
+            document.getElementById("info-custom-tag1").value = categoryData.metaTags[0];
+            document.getElementById("info-custom-tag2").value = categoryData.metaTags[1];
+
+            // Set default theme from DB
+            setTheme(categoryData.theme);
+            calculateWords();
+            renderInfographic();
+        }
+
+        function setTheme(themeKey) {
+            selectedTheme = themeKey;
+            // Highlight selected button
+            const themeButtons = ["rose", "gold", "emerald", "violet"];
+            themeButtons.forEach(key => {
+                const btn = document.getElementById(`theme-btn-${key}`);
+                if (key === themeKey) {
+                    btn.classList.add("ring-4", "ring-slate-900", "scale-105");
+                } else {
+                    btn.classList.remove("ring-4", "ring-slate-900", "scale-105");
+                }
+            });
+            renderInfographic();
+        }
+
+        function calculateWords() {
+            const text = document.getElementById("post-textarea").value;
+            const words = text.trim().split(/\s+/).filter(word => word.length > 0);
+            const count = words.length;
+            
+            const badge = document.getElementById("word-count-badge");
+            badge.textContent = `${count} words`;
+
+            if (count < 150 || count > 200) {
+                badge.className = "text-xs font-bold bg-amber-50 text-amber-700 px-3 py-1 rounded-full border border-amber-200";
+            } else {
+                badge.className = "text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full border border-emerald-200";
+            }
+        }
+
+        // Copies DALL-E 3 visual prompt for ChatGPT usage
+        function copyPromptToClipboard() {
+            const categoryData = CAMPAIGN_DATABASE[currentIdx];
+            const tempInput = document.createElement("textarea");
+            tempInput.value = categoryData.aiPrompt;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast("✨ Premium ChatGPT DALL-E 3 Prompt copied!");
+        }
+
+        function getDessertVectorArtwork(type, theme) {
+            // Colors based on theme for seamless integration
+            const accent = theme.accentColor;
+            const strokeColor = theme.textColor;
+            const lightColor = theme.textColorLight;
+
+            // Highly sophisticated dynamic vector designs based on dessert category
+            switch (type) {
+                case "milestone":
+                    return `
+                        <!-- 3-Tier Golden Milestone Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Stand -->
+                            <path d="M -180,240 L 180,240 L 120,280 L -120,280 Z" fill="url(#goldMetallic)" filter="url(#premium-shadow)" />
+                            <rect x="-160" y="230" width="320" height="15" rx="5" fill="#f8fafc" />
+                            
+                            <!-- Bottom Tier -->
+                            <rect x="-140" y="100" width="280" height="130" rx="10" fill="#fcfcfc" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <!-- Gold Leaf Patterns on Bottom Tier -->
+                            <path d="M -140,160 Q -100,120 -60,180 Q -20,130 20,170 Q 80,110 140,150 L 140,225 L -140,225 Z" fill="url(#goldMetallic)" opacity="0.35" />
+                            
+                            <!-- Middle Tier -->
+                            <rect x="-105" y="-10" width="210" height="110" rx="8" fill="#fcfcfc" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <!-- Golden Ribbon -->
+                            <rect x="-103" y="80" width="206" height="15" fill="url(#goldMetallic)" />
+                            
+                            <!-- Top Tier -->
+                            <rect x="-70" y="-100" width="140" height="90" rx="6" fill="#fcfcfc" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <!-- Drip Effect -->
+                            <path d="M -68,-12 C -40,-12 -45,15 -30,15 C -15,15 -10,-12 10,-12 C 30,-12 25,18 45,18 C 60,18 55,-12 68,-12 L 68,-10 L -68,-10 Z" fill="url(#goldMetallic)" />
+
+                            <!-- Shimmer Sparkles & Orchids -->
+                            <circle cx="-115" cy="140" r="14" fill="#fcfcfc" stroke="url(#goldMetallic)" stroke-width="3" />
+                            <circle cx="-115" cy="140" r="6" fill="url(#goldMetallic)" />
+                            <circle cx="115" cy="120" r="14" fill="#fcfcfc" stroke="url(#goldMetallic)" stroke-width="3" />
+                            <circle cx="115" cy="120" r="6" fill="url(#goldMetallic)" />
+
+                            <!-- 50 / Sparkler Topper -->
+                            <line x1="0" y1="-100" x2="0" y2="-150" stroke="url(#goldMetallic)" stroke-width="6" />
+                            <circle cx="0" cy="-155" r="25" fill="none" stroke="url(#goldMetallic)" stroke-width="5" />
+                            <text x="0" y="-146" font-family="'Playfair Display', serif" font-weight="900" font-size="26" fill="url(#goldMetallic)" text-anchor="middle">50</text>
+                            
+                            <!-- Sparkle stars -->
+                            <path d="M -90,-160 L -85,-145 L -70,-140 L -85,-135 L -90,-120 L -95,-135 L -110,-140 L -95,-145 Z" fill="url(#goldMetallic)" />
+                            <path d="M 90,-150 L 95,-135 L 110,-130 L 95,-125 L 90,-110 L 85,-125 L 70,-130 L 85,-135 Z" fill="url(#goldMetallic)" />
+                        </g>
+                    `;
+                case "animal":
+                    return `
+                        <!-- Cute Luxury Panda Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Base Stand -->
+                            <ellipse cx="0" cy="230" rx="190" ry="30" fill="url(#emeraldMetallic)" opacity="0.8" />
+                            <ellipse cx="0" cy="225" rx="180" ry="25" fill="#f8fafc" />
+
+                            <!-- Panda Body / Bottom Tier -->
+                            <rect x="-110" y="60" width="220" height="150" rx="75" fill="#f8fafc" stroke="#334155" stroke-width="5" />
+                            
+                            <!-- Panda Head / Top Tier -->
+                            <circle cx="0" cy="10" r="100" fill="#ffffff" stroke="#334155" stroke-width="5" />
+                            
+                            <!-- Ears -->
+                            <circle cx="-85" cy="-85" r="35" fill="#334155" />
+                            <circle cx="-85" cy="-85" r="18" fill="#fda4af" />
+                            <circle cx="85" cy="-85" r="35" fill="#334155" />
+                            <circle cx="85" cy="-85" r="18" fill="#fda4af" />
+
+                            <!-- Eyes -->
+                            <ellipse cx="-40" cy="0" rx="22" ry="28" fill="#334155" />
+                            <circle cx="-35" cy="-4" r="8" fill="#ffffff" />
+                            <ellipse cx="40" cy="0" rx="22" ry="28" fill="#334155" />
+                            <circle cx="35" cy="-4" r="8" fill="#ffffff" />
+
+                            <!-- Nose & Cheeks -->
+                            <polygon points="-12,25 12,25 0,35" fill="#334155" />
+                            <circle cx="-65" cy="35" r="12" fill="#fda4af" opacity="0.6" />
+                            <circle cx="65" cy="35" r="12" fill="#fda4af" opacity="0.6" />
+
+                            <!-- Bamboo shoots on side -->
+                            <rect x="130" y="60" width="14" height="150" rx="5" fill="url(#emeraldMetallic)" />
+                            <path d="M 144,110 Q 170,100 155,80 Q 144,100 144,110 Z" fill="#22c55e" />
+                            <path d="M 130,150 Q 100,140 115,120 Q 130,140 130,150 Z" fill="#22c55e" />
+                        </g>
+                    `;
+                case "boys":
+                    return `
+                        <!-- Boys Rocket/Cosmic Launch Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Base Cake -->
+                            <rect x="-130" y="70" width="260" height="160" rx="15" fill="#1e1b4b" stroke="#6366f1" stroke-width="5" />
+                            <!-- Constellations on Cake -->
+                            <circle cx="-70" cy="110" r="5" fill="#fff" />
+                            <circle cx="-40" cy="130" r="3" fill="#fff" />
+                            <circle cx="60" cy="150" r="4" fill="#fff" />
+                            <line x1="-70" y1="110" x2="-40" y2="130" stroke="#4f46e5" stroke-width="2" />
+                            
+                            <!-- Launch Flames / Clouds -->
+                            <ellipse cx="0" cy="70" rx="80" ry="30" fill="#f97316" filter="url(#glow-effect)" opacity="0.8" />
+                            <ellipse cx="0" cy="65" rx="100" ry="25" fill="#facc15" />
+
+                            <!-- Rocket Ship -->
+                            <g transform="translate(0, -30)">
+                                <!-- Rocket Body -->
+                                <rect x="-35" y="-90" width="70" height="130" rx="35" fill="#f8fafc" stroke="#334155" stroke-width="4" />
+                                <!-- Rocket Nose Cone -->
+                                <path d="M -35,-55 C -35,-120 0,-150 0,-150 C 0,-150 35,-120 35,-55 Z" fill="#ef4444" stroke="#334155" stroke-width="4" />
+                                <!-- Fins -->
+                                <path d="M -35,10 L -65,40 L -35,40 Z" fill="#ef4444" stroke="#334155" stroke-width="4" />
+                                <path d="M 35,10 L 65,40 L 35,40 Z" fill="#ef4444" stroke="#334155" stroke-width="4" />
+                                <!-- Window -->
+                                <circle cx="0" cy="-20" r="20" fill="#38bdf8" stroke="#334155" stroke-width="4" />
+                                <circle cx="-5" cy="-25" r="6" fill="#fff" opacity="0.8" />
+                            </g>
+
+                            <!-- Space Stars -->
+                            <polygon points="120,-30 125,-15 140,-10 125,-5 120,10 115,-5 100,-10 115,-15" fill="#facc15" />
+                            <polygon points="-120,-40 -115,-25 -100,-20 -115,-15 -120,0 -125,-15 -140,-20 -125,-25" fill="#38bdf8" />
+                        </g>
+                    `;
+                case "cupcake":
+                    return `
+                        <!-- Luxury Cupcake Masterpiece -->
+                        <g transform="translate(540, 520)">
+                            <!-- Shadow -->
+                            <ellipse cx="0" cy="210" rx="130" ry="25" fill="#000" opacity="0.15" filter="url(#glow-effect)" />
+
+                            <!-- Foil Cup Liner -->
+                            <path d="M -90,60 L -65,200 L 65,200 L 90,60 Z" fill="url(#goldMetallic)" stroke="#78350F" stroke-width="4" />
+                            <!-- Liner Ridges -->
+                            <line x1="-70" y1="60" x2="-50" y2="200" stroke="#78350F" stroke-width="2" />
+                            <line x1="-35" y1="60" x2="-25" y2="200" stroke="#78350F" stroke-width="2" />
+                            <line x1="0" y1="60" x2="0" y2="200" stroke="#78350F" stroke-width="2" />
+                            <line x1="35" y1="60" x2="25" y2="200" stroke="#78350F" stroke-width="2" />
+                            <line x1="70" y1="60" x2="50" y2="200" stroke="#78350F" stroke-width="2" />
+
+                            <!-- Giant Cream Swirl -->
+                            <!-- Layer 1 -->
+                            <path d="M -110,60 C -110,15 -20,10 0,25 C 20,10 110,15 110,60 Z" fill="#ffe4e6" stroke="#fb7185" stroke-width="3" />
+                            <!-- Layer 2 -->
+                            <path d="M -85,15 C -85,-20 -15,-25 0,-10 C 15,-25 85,-20 85,15 Z" fill="#ffd1d6" stroke="#fb7185" stroke-width="3" />
+                            <!-- Layer 3 -->
+                            <path d="M -55,-20 C -55,-50 0,-55 0,-40 C 0,-55 55,-50 55,-20 Z" fill="#ffb3c1" stroke="#e11d48" stroke-width="3" />
+
+                            <!-- Topper Cherry -->
+                            <circle cx="0" cy="-65" r="22" fill="#be123c" stroke="#9f1239" stroke-width="3" />
+                            <!-- Cherry stem -->
+                            <path d="M 10,-80 Q 40,-120 15,-140" fill="none" stroke="#4f772d" stroke-width="4" stroke-linecap="round" />
+                            <ellipse cx="-6" cy="-70" rx="6" ry="10" fill="#fff" opacity="0.6" transform="rotate(-30, -6, -70)" />
+
+                            <!-- Shimmer Pearls -->
+                            <circle cx="-50" cy="35" r="6" fill="#fff" />
+                            <circle cx="45" cy="25" r="8" fill="url(#goldMetallic)" />
+                            <circle cx="10" cy="-5" r="5" fill="#fff" />
+                        </g>
+                    `;
+                case "fun":
+                    return `
+                        <!-- Whimsical Gravity Defying Floating Teapot Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Bottom Teacup Cake -->
+                            <rect x="-90" y="110" width="180" height="90" rx="40" fill="#fcfcfc" stroke="#db2777" stroke-width="4" />
+                            <path d="M 80,130 C 120,130 120,180 80,180" fill="none" stroke="#db2777" stroke-width="5" />
+                            <!-- Plate -->
+                            <ellipse cx="0" cy="210" rx="130" ry="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="3" />
+
+                            <!-- Gravity Defying Tea Stream -->
+                            <!-- Uses a transparent, glowing amber glass tube effect -->
+                            <path d="M -110,-100 Q -40,40 0,115" fill="none" stroke="url(#goldMetallic)" stroke-width="34" stroke-linecap="round" filter="url(#glow-effect)" opacity="0.8" />
+                            <path d="M -110,-100 Q -40,40 0,115" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="0.6" />
+
+                            <!-- Floating Whimsical Teapot -->
+                            <g transform="translate(-160, -170)">
+                                <!-- Teapot Body -->
+                                <circle cx="50" cy="50" r="65" fill="#fdf2f8" stroke="#db2777" stroke-width="5" />
+                                <!-- Spout pouring down -->
+                                <path d="M 100,60 Q 130,90 140,110 L 110,110 Z" fill="#db2777" />
+                                <!-- Handle -->
+                                <path d="M -10,35 C -40,10 -40,90 -10,65" fill="none" stroke="#db2777" stroke-width="6" />
+                                <!-- Lid -->
+                                <path d="M 20,-10 L 80,-10 L 50,-30 Z" fill="#fdf2f8" stroke="#db2777" stroke-width="5" />
+                                <circle cx="50" cy="-35" r="12" fill="#db2777" />
+                            </g>
+                        </g>
+                    `;
+                case "kids":
+                    return `
+                        <!-- Magical Kids Fantasy Castle Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Cake Base -->
+                            <rect x="-140" y="100" width="280" height="120" rx="15" fill="#e0f2fe" stroke="#38bdf8" stroke-width="5" />
+                            <!-- Rainbow Arches on base -->
+                            <path d="M -60,220 A 60,60 0 0,1 60,220" fill="none" stroke="#fda4af" stroke-width="6" />
+                            <path d="M -45,220 A 45,45 0 0,1 45,220" fill="none" stroke="#fef08a" stroke-width="6" />
+
+                            <!-- Castle Towers -->
+                            <!-- Center Tower -->
+                            <rect x="-35" y="-30" width="70" height="130" fill="#f0f9ff" stroke="#38bdf8" stroke-width="4" />
+                            <polygon points="-45,-30 45,-30 0,-100" fill="#f43f5e" stroke="#334155" stroke-width="4" />
+                            <rect x="-12" y="10" width="24" height="40" rx="12" fill="#fef08a" />
+                            
+                            <!-- Left Tower -->
+                            <rect x="-105" y="20" width="45" height="80" fill="#f0f9ff" stroke="#38bdf8" stroke-width="4" />
+                            <polygon points="-115,20 -55,20 -85,-30" fill="#38bdf8" stroke="#334155" stroke-width="4" />
+
+                            <!-- Right Tower -->
+                            <rect x="60" y="20" width="45" height="80" fill="#f0f9ff" stroke="#38bdf8" stroke-width="4" />
+                            <polygon points="50,20 110,20 80,-30" fill="#38bdf8" stroke="#334155" stroke-width="4" />
+
+                            <!-- Floating Clouds -->
+                            <circle cx="-130" cy="50" r="25" fill="#fff" filter="url(#premium-shadow)" />
+                            <circle cx="-100" cy="45" r="30" fill="#fff" />
+                            <circle cx="120" cy="40" r="25" fill="#fff" filter="url(#premium-shadow)" />
+                            <circle cx="145" cy="45" r="20" fill="#fff" />
+                        </g>
+                    `;
+                case "sexy":
+                    return `
+                        <!-- High Fashion Glamour / Handbag Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Glamour Stand -->
+                            <ellipse cx="0" cy="220" rx="170" ry="25" fill="#1e1b4b" opacity="0.9" />
+                            <ellipse cx="0" cy="215" rx="160" ry="20" fill="#fff" />
+
+                            <!-- Quilted Designer Handbag Cake -->
+                            <path d="M -110,50 L -125,180 L 125,180 L 110,50 Z" fill="#db2777" stroke="#9d174d" stroke-width="5" />
+                            <!-- Quilt Cross-hatch patterns -->
+                            <path d="M -110,50 L 50,180 M -60,50 L 100,180 M -10,50 L 125,160 M -125,160 L 10,180 M -120,110 L -40,180" fill="none" stroke="#f472b6" stroke-width="2.5" />
+                            <path d="M 110,50 L -50,180 M 60,50 L -100,180 M 10,50 L -125,160 M 125,160 L -10,180 M 120,110 L 40,180" fill="none" stroke="#f472b6" stroke-width="2.5" />
+
+                            <!-- Gold Logo / Clasp -->
+                            <rect x="-22" y="100" width="44" height="35" rx="8" fill="url(#goldMetallic)" stroke="#78350F" stroke-width="3" />
+                            <circle cx="0" cy="118" r="8" fill="#fff" />
+
+                            <!-- Pearl Carrying Strap -->
+                            <path d="M -100,50 Q 0,-60 100,50" fill="none" stroke="url(#goldMetallic)" stroke-width="8" />
+                            <!-- Drawing individual pearls -->
+                            <circle cx="-75" cy="10" r="9" fill="#f8fafc" />
+                            <circle cx="-45" cy="-20" r="9" fill="#f8fafc" />
+                            <circle cx="0" cy="-30" r="9" fill="#f8fafc" />
+                            <circle cx="45" cy="-20" r="9" fill="#f8fafc" />
+                            <circle cx="75" cy="10" r="9" fill="#f8fafc" />
+                        </g>
+                    `;
+                case "musical":
+                    return `
+                        <!-- Sophisticated Grand Piano & Music Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Base Marble Cylinder Cake -->
+                            <rect x="-120" y="70" width="240" height="150" rx="10" fill="#111827" stroke="url(#goldMetallic)" stroke-width="5" />
+                            
+                            <!-- Golden Music Score Wrapping Base -->
+                            <path d="M -120,130 Q -60,110 0,130 Q 60,150 120,130" fill="none" stroke="url(#goldMetallic)" stroke-width="6" />
+                            
+                            <!-- Sleek Ebony/Ivory Keyboard -->
+                            <g transform="translate(0, -10)">
+                                <rect x="-100" y="-10" width="200" height="45" rx="5" fill="#fff" stroke="#111827" stroke-width="4" />
+                                <!-- Keys division -->
+                                <line x1="-75" y1="-10" x2="-75" y2="35" stroke="#111827" stroke-width="2" />
+                                <line x1="-50" y1="-10" x2="-50" y2="35" stroke="#111827" stroke-width="2" />
+                                <line x1="-25" y1="-10" x2="-25" y2="35" stroke="#111827" stroke-width="2" />
+                                <line x1="0" y1="-10" x2="0" y2="35" stroke="#111827" stroke-width="2" />
+                                <line x1="25" y1="-10" x2="25" y2="35" stroke="#111827" stroke-width="2" />
+                                <line x1="50" y1="-10" x2="50" y2="35" stroke="#111827" stroke-width="2" />
+                                <line x1="75" y1="-10" x2="75" y2="35" stroke="#111827" stroke-width="2" />
+
+                                <!-- Black Keys -->
+                                <rect x="-82" y="-10" width="14" height="25" fill="#111827" />
+                                <rect x="-57" y="-10" width="14" height="25" fill="#111827" />
+                                <rect x="-32" y="-10" width="14" height="25" fill="#111827" />
+                                <rect x="18" y="-10" width="14" height="25" fill="#111827" />
+                                <rect x="43" y="-10" width="14" height="25" fill="#111827" />
+                                <rect x="68" y="-10" width="14" height="25" fill="#111827" />
+                            </g>
+
+                            <!-- Golden Treble Clef -->
+                            <g transform="translate(0, -110)" filter="url(#glow-effect)">
+                                <path d="M 0,80 L 0,-10 Q 20,-30 0,-50 Q -20,-70 0,-90 Q 20,-70 20,-40 Q 20,-10 0,10 Q -20,20 -10,40 Q 0,50 15,20" fill="none" stroke="url(#goldMetallic)" stroke-width="8" stroke-linecap="round" />
+                            </g>
+                        </g>
+                    `;
+                case "sports":
+                    return `
+                        <!-- Championship Sports Trophy Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Base Green Turf Cake -->
+                            <rect x="-130" y="80" width="260" height="140" rx="12" fill="url(#emeraldMetallic)" stroke="#166534" stroke-width="5" />
+                            <!-- White Goal lines -->
+                            <path d="M -130,170 Q 0,150 130,170" fill="none" stroke="#fff" stroke-width="4" opacity="0.8" />
+
+                            <!-- Golden Championship Trophy Cup -->
+                            <g transform="translate(0, -30)" filter="url(#premium-shadow)">
+                                <!-- Cup Bowl -->
+                                <path d="M -60,-60 L 60,-60 L 50,10 C 40,50 -40,50 -50,10 Z" fill="url(#goldMetallic)" stroke="#78350F" stroke-width="3" />
+                                <!-- Stem -->
+                                <rect x="-15" y="42" width="30" height="40" fill="url(#goldMetallic)" stroke="#78350F" stroke-width="3" />
+                                <!-- Base -->
+                                <rect x="-45" y="82" width="90" height="20" rx="5" fill="#1e293b" />
+
+                                <!-- Handles -->
+                                <path d="M -58,-40 C -90,-40 -90,-10 -48,10" fill="none" stroke="url(#goldMetallic)" stroke-width="7" />
+                                <path d="M 58,-40 C 90,-40 90,-10 48,10" fill="none" stroke="url(#goldMetallic)" stroke-width="7" />
+
+                                <!-- Shimmer Stars popping out -->
+                                <circle cx="0" cy="-20" r="10" fill="#fff" />
+                                <polygon points="0,-32 3,-23 12,-20 3,-17 0,-8 -3,-17 -12,-20 -3,-23" fill="url(#goldMetallic)" />
+                            </g>
+                        </g>
+                    `;
+                case "wedding":
+                    return `
+                        <!-- Grand Multi-tier Lace Wedding Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Glass/Silver Stand -->
+                            <path d="M -160,230 L 160,230 L 110,260 L -110,260 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3" />
+
+                            <!-- Tier 1 -->
+                            <rect x="-130" y="110" width="260" height="120" rx="12" fill="#fff" stroke="#fecdd3" stroke-width="4" />
+                            <!-- Detailed Sugar Lace patterns -->
+                            <path d="M -130,140 Q -100,160 -70,140 Q -40,160 -10,140 Q 20,160 50,140 Q 80,160 110,140 Q 120,145 130,140" fill="none" stroke="#f43f5e" stroke-width="3" opacity="0.4" />
+
+                            <!-- Tier 2 -->
+                            <rect x="-95" y="10" width="190" height="100" rx="10" fill="#fff" stroke="#fecdd3" stroke-width="4" />
+                            <!-- Lace -->
+                            <path d="M -95,40 Q -65,60 -35,40 Q -5,60 25,40 Q 55,60 85,40 Q 95,45 95,40" fill="none" stroke="#f43f5e" stroke-width="3" opacity="0.4" />
+
+                            <!-- Tier 3 -->
+                            <rect x="-65" y="-80" width="130" height="90" rx="8" fill="#fff" stroke="#fecdd3" stroke-width="4" />
+
+                            <!-- Cascading Sugar Roses -->
+                            <g transform="translate(0,0)">
+                                <!-- Rose 1 -->
+                                <circle cx="65" cy="100" r="22" fill="#fda4af" stroke="#f43f5e" stroke-width="2" />
+                                <circle cx="65" cy="100" r="12" fill="#f43f5e" />
+                                <!-- Rose 2 -->
+                                <circle cx="35" cy="15" r="18" fill="#ffe4e6" stroke="#f43f5e" stroke-width="2" />
+                                <circle cx="35" cy="15" r="10" fill="#fda4af" />
+                                <!-- Rose 3 -->
+                                <circle cx="5" cy="-60" r="15" fill="#fda4af" stroke="#f43f5e" stroke-width="2" />
+                            </g>
+
+                            <!-- Warm lights ambiance -->
+                            <circle cx="-110" cy="-120" r="8" fill="#fef08a" filter="url(#glow-effect)" />
+                            <circle cx="110" cy="-100" r="6" fill="#fef08a" filter="url(#glow-effect)" />
+                        </g>
+                    `;
+                case "corporate":
+                    return `
+                        <!-- Corporate Architectural Pillar Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Dark Obsidian Base -->
+                            <rect x="-160" y="220" width="320" height="30" rx="5" fill="#0f172a" />
+
+                            <!-- Sharp Geometric Pillars -->
+                            <!-- Column 1 -->
+                            <rect x="-120" y="40" width="110" height="180" fill="#1e293b" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <rect x="-110" y="50" width="90" height="160" fill="#334155" />
+
+                            <!-- Column 2 -->
+                            <rect x="10" y="-30" width="110" height="250" fill="#0f172a" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <rect x="20" y="-20" width="90" height="230" fill="#1e293b" />
+
+                            <!-- Corporate Golden Seal plaque -->
+                            <rect x="-40" y="70" width="80" height="80" rx="40" fill="url(#goldMetallic)" stroke="#fff" stroke-width="3" filter="url(#premium-shadow)" />
+                            <!-- Laurel wreath in Gold -->
+                            <circle cx="0" cy="110" r="22" fill="none" stroke="#78350F" stroke-width="3" stroke-dasharray="10, 5" />
+                            <text x="0" y="117" font-family="'Inter', sans-serif" font-weight="900" font-size="20" fill="#78350F" text-anchor="middle">20</text>
+                        </g>
+                    `;
+                case "boss":
+                    return `
+                        <!-- Executive Suitcase & Rolex Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Mahogany Desk Stand -->
+                            <rect x="-170" y="210" width="340" height="40" rx="8" fill="#451a03" stroke="#78350F" stroke-width="3" />
+
+                            <!-- Leather Suitcase Cake Body -->
+                            <rect x="-120" y="60" width="240" height="150" rx="18" fill="#78350F" stroke="#451a03" stroke-width="5" />
+                            <!-- Stitch Details -->
+                            <rect x="-110" y="70" width="220" height="130" rx="10" fill="none" stroke="#fcd34d" stroke-width="2" stroke-dasharray="8, 6" />
+
+                            <!-- Gold Locks -->
+                            <rect x="-70" y="50" width="30" height="25" rx="4" fill="url(#goldMetallic)" />
+                            <rect x="40" y="50" width="30" height="25" rx="4" fill="url(#goldMetallic)" />
+
+                            <!-- Cigar / Rolex Topper on Desk -->
+                            <g transform="translate(50, 195)">
+                                <rect x="-60" y="0" width="120" height="15" rx="4" fill="url(#goldMetallic)" />
+                                <circle cx="0" cy="7" r="16" fill="url(#goldMetallic)" stroke="#451a03" stroke-width="2" />
+                                <circle cx="0" cy="7" r="11" fill="#1e293b" />
+                            </g>
+                        </g>
+                    `;
+                case "success":
+                    return `
+                        <!-- Triumph & Achievement Podium Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Base Podium Cake -->
+                            <polygon points="-150,220 -110,80 110,80 150,220" fill="#f8fafc" stroke="url(#goldMetallic)" stroke-width="5" />
+                            <rect x="-100" y="95" width="200" height="115" fill="url(#goldMetallic)" opacity="0.15" />
+
+                            <!-- Star Topper Rising -->
+                            <g transform="translate(0, -20)" filter="url(#glow-effect)">
+                                <line x1="0" y1="100" x2="0" y2="-50" stroke="url(#goldMetallic)" stroke-width="8" />
+                                
+                                <!-- Giant 24k Gold Star -->
+                                <polygon points="0,-110 18,-65 65,-65 28,-40 42,5 0,-20 -42,5 -28,-40 -65,-65 -18,-65" fill="url(#goldMetallic)" stroke="#fff" stroke-width="4" />
+                            </g>
+                            
+                            <!-- Success Laurel surrounding -->
+                            <path d="M -100,50 Q -150,-10 -90,-60" fill="none" stroke="url(#goldMetallic)" stroke-width="5" stroke-linecap="round" />
+                            <path d="M 100,50 Q 150,-10 90,-60" fill="none" stroke="url(#goldMetallic)" stroke-width="5" stroke-linecap="round" />
+                        </g>
+                    `;
+                case "staff":
+                    return `
+                        <!-- Staff Engagement Dessert Sharing Platter -->
+                        <g transform="translate(540, 520)">
+                            <!-- Large Golden Lazy Susan tray -->
+                            <ellipse cx="0" cy="190" rx="190" ry="40" fill="url(#goldMetallic)" />
+                            <ellipse cx="0" cy="185" rx="180" ry="35" fill="#f8fafc" stroke="#e2e8f0" stroke-width="3" />
+
+                            <!-- Assorted treats in high-fidelity -->
+                            <!-- Mini Cake in center -->
+                            <rect x="-40" y="70" width="80" height="80" rx="10" fill="url(#emeraldMetallic)" />
+                            <rect x="-35" y="80" width="70" height="60" fill="#fff" />
+
+                            <!-- Macaron Tower Left -->
+                            <g transform="translate(-100, 110)">
+                                <ellipse cx="0" cy="40" rx="25" ry="12" fill="#fbcfe8" />
+                                <ellipse cx="0" cy="25" rx="22" ry="11" fill="#fef08a" />
+                                <ellipse cx="0" cy="10" rx="18" ry="9" fill="#a7f3d0" />
+                            </g>
+
+                            <!-- Cupcakes Right -->
+                            <g transform="translate(100, 110)">
+                                <path d="M -20,20 L -15,50 L 15,50 L 20,20 Z" fill="#78350F" />
+                                <circle cx="0" cy="10" r="20" fill="#fecdd3" />
+                                <circle cx="0" cy="-5" r="8" fill="#ef4444" />
+                            </g>
+                        </g>
+                    `;
+                case "vip":
+                    return `
+                        <!-- Avant-Garde Velvet VIP Sculpture Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- High End Gallery Pedestal -->
+                            <rect x="-110" y="160" width="220" height="80" fill="#1e293b" stroke="#475569" stroke-width="4" />
+
+                            <!-- Abstract Shards Cake -->
+                            <!-- Shard 1 (Deep Velvet Violet) -->
+                            <polygon points="-80,160 0,-70 30,160" fill="#581C87" stroke="url(#goldMetallic)" stroke-width="3" />
+                            <!-- Shard 2 (Black Slate) -->
+                            <polygon points="-20,160 80,-30 100,160" fill="#0f172a" stroke="url(#goldMetallic)" stroke-width="3" />
+                            <!-- Shard 3 (Shimmer Gold) -->
+                            <polygon points="-40,160 -10,30 40,160" fill="url(#goldMetallic)" opacity="0.9" />
+
+                            <!-- Floating Spheres (Molecular Gastronomy) -->
+                            <circle cx="-60" cy="10" r="14" fill="url(#goldMetallic)" filter="url(#glow-effect)" />
+                            <circle cx="60" cy="30" r="10" fill="#fff" />
+                        </g>
+                    `;
+                case "launch":
+                    return `
+                        <!-- High-fidelity Luxury Perfume Replica Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Silk Display Cushion Base -->
+                            <path d="M -150,160 Q 0,130 150,160 L 120,230 Q 0,210 -120,230 Z" fill="#f43f5e" />
+
+                            <!-- Glass Perfume Bottle Cake Replica -->
+                            <g transform="translate(0, -30)" filter="url(#premium-shadow)">
+                                <!-- Glass Body -->
+                                <rect x="-65" y="-50" width="130" height="150" rx="15" fill="none" stroke="url(#emeraldMetallic)" stroke-width="8" />
+                                <rect x="-57" y="-42" width="114" height="134" rx="10" fill="#fff" opacity="0.85" />
+                                
+                                <!-- Golden Fragrance Liquid level -->
+                                <rect x="-55" y="10" width="110" height="80" rx="5" fill="url(#goldMetallic)" opacity="0.7" />
+
+                                <!-- Golden Collar -->
+                                <rect x="-25" y="-72" width="50" height="22" fill="url(#goldMetallic)" stroke="#78350F" stroke-width="2" />
+                                <!-- Crystal Topper Crown -->
+                                <circle cx="0" cy="-90" r="22" fill="none" stroke="url(#emeraldMetallic)" stroke-width="6" />
+                                <circle cx="0" cy="-90" r="15" fill="url(#goldMetallic)" />
+                            </g>
+                        </g>
+                    `;
+                case "media":
+                    return `
+                        <!-- Photogenic Influencer / Camera Theme Cake -->
+                        <g transform="translate(540, 520)">
+                            <!-- Neon Splash base -->
+                            <ellipse cx="0" cy="210" rx="170" ry="25" fill="#a855f7" opacity="0.7" filter="url(#glow-effect)" />
+
+                            <!-- Camera Body Cake -->
+                            <rect x="-110" y="70" width="220" height="130" rx="20" fill="#1e293b" stroke="#f43f5e" stroke-width="5" />
+                            <!-- Flash Box -->
+                            <rect x="-80" y="45" width="40" height="25" fill="#e2e8f0" stroke="#1e293b" stroke-width="3" />
+                            <!-- Red Recording dot -->
+                            <circle cx="70" cy="100" r="10" fill="#ef4444" />
+
+                            <!-- Master Camera Lens (Focal point) -->
+                            <circle cx="0" cy="135" r="45" fill="#0f172a" stroke="url(#goldMetallic)" stroke-width="6" />
+                            <circle cx="0" cy="135" r="28" fill="#38bdf8" />
+                            <!-- Reflection in lens -->
+                            <ellipse cx="-10" cy="125" rx="8" ry="15" fill="#fff" opacity="0.7" transform="rotate(-30, -10, 125)" />
+                        </g>
+                    `;
+                case "dinner":
+                    return `
+                        <!-- Corporate Dinner 4-Tier Sequin Masterpiece -->
+                        <g transform="translate(540, 520)">
+                            <!-- Luxury Ballroom Table Cloth Base -->
+                            <ellipse cx="0" cy="230" rx="190" ry="30" fill="#0f172a" />
+
+                            <!-- 4-Tiers Cascading Down -->
+                            <!-- Tier 1 -->
+                            <rect x="-130" y="150" width="260" height="80" fill="#1e293b" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <!-- Golden Sequin Dot Arrays -->
+                            <circle cx="-100" cy="190" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="-60" cy="190" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="-20" cy="190" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="20" cy="190" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="60" cy="190" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="100" cy="190" r="4" fill="url(#goldMetallic)" />
+
+                            <!-- Tier 2 -->
+                            <rect x="-100" y="80" width="200" height="70" fill="#1e293b" stroke="url(#goldMetallic)" stroke-width="4" />
+                            <circle cx="-70" cy="115" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="-30" cy="115" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="10" cy="115" r="4" fill="url(#goldMetallic)" />
+                            <circle cx="50" cy="115" r="4" fill="url(#goldMetallic)" />
+
+                            <!-- Tier 3 -->
+                            <rect x="-70" y="20" width="140" height="60" fill="#1e293b" stroke="url(#goldMetallic)" stroke-width="4" />
+
+                            <!-- Tier 4 (Crown topper) -->
+                            <rect x="-40" y="-30" width="80" height="50" fill="#1e293b" stroke="url(#goldMetallic)" stroke-width="4" />
+                            
+                            <!-- Champagne Flutes Toasting on Top -->
+                            <g transform="translate(0, -60)" filter="url(#glow-effect)">
+                                <path d="M -20,0 L -5,-30 L -25,-30 Z" fill="none" stroke="url(#goldMetallic)" stroke-width="3" />
+                                <path d="M 20,0 L 5,-30 L 25,-30 Z" fill="none" stroke="url(#goldMetallic)" stroke-width="3" />
+                                <line x1="-12" y1="0" x2="-12" y2="20" stroke="url(#goldMetallic)" stroke-width="3" />
+                                <line x1="12" y1="0" x2="12" y2="20" stroke="url(#goldMetallic)" stroke-width="3" />
+                            </g>
+                        </g>
+                    `;
+                default:
+                    return '';
+            }
+        }
+
+        // Main SVG layout generator designed like a professional creative brief board
+        function renderInfographic() {
+            const data = CAMPAIGN_DATABASE[currentIdx];
+            const theme = THEME_PRESETS[selectedTheme];
+
+            const mainHeadline = document.getElementById("info-custom-headline").value || data.infographic.title;
+            const tag1 = document.getElementById("info-custom-tag1").value || data.metaTags[0];
+            const tag2 = document.getElementById("info-custom-tag2").value || data.metaTags[1];
+            const tag3 = data.metaTags[2] || "20+ Yrs Exp";
+
+            const svg = document.getElementById("infographic-svg");
+
+            // Dynamic Custom Vector Illustration Loader
+            const cakeIllustration = getDessertVectorArtwork(data.graphicType, theme);
+
+            // Format prompt text to fit into multiple SVG text lines dynamically
+            const promptWords = data.aiPrompt.split(" ");
+            let lines = [];
+            let currentLine = "";
+            promptWords.forEach(word => {
+                if ((currentLine + word).length > 40) {
+                    lines.push(currentLine.trim());
+                    currentLine = word + " ";
+                } else {
+                    currentLine += word + " ";
+                }
+            });
+            if (currentLine) lines.push(currentLine.trim());
+            // Limit to max 7 lines to balance top illustration space on 9:16 layout
+            lines = lines.slice(0, 7);
+
+            let promptTextBlocks = "";
+            let startY = 1200;
+            lines.forEach((line, i) => {
+                promptTextBlocks += `<text x="170" y="${startY + (i * 44)}" font-family="'Inter', sans-serif" font-weight="600" font-size="25" fill="#334155" opacity="0.9">${line}</text>`;
+            });
+
+            let htmlContent = `
+                <defs>
+                    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="${theme.bgGradStart}" />
+                        <stop offset="50%" stop-color="${theme.bgGradMid}" />
+                        <stop offset="100%" stop-color="${theme.bgGradEnd}" />
+                    </linearGradient>
+
+                    <!-- Polished Metallic Gold Gradient -->
+                    <linearGradient id="goldMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#78350F" />
+                        <stop offset="20%" stop-color="#FCD34D" />
+                        <stop offset="40%" stop-color="#F59E0B" />
+                        <stop offset="80%" stop-color="#FCD34D" />
+                        <stop offset="100%" stop-color="#78350F" />
+                    </linearGradient>
+
+                    <!-- Shimmer Rose Quartz Gradient -->
+                    <linearGradient id="roseMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#881337" />
+                        <stop offset="30%" stop-color="#FDA4AF" />
+                        <stop offset="50%" stop-color="#F43F5E" />
+                        <stop offset="85%" stop-color="#FB7185" />
+                        <stop offset="100%" stop-color="#881337" />
+                    </linearGradient>
+
+                    <!-- Fresh Emerald Mint Gradient -->
+                    <linearGradient id="emeraldMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#064e3b" />
+                        <stop offset="30%" stop-color="#a7f3d0" />
+                        <stop offset="60%" stop-color="#10b981" />
+                        <stop offset="90%" stop-color="#34d399" />
+                        <stop offset="100%" stop-color="#064e3b" />
+                    </linearGradient>
+
+                    <!-- Premium Royal Violet Gradient -->
+                    <linearGradient id="violetMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#4c1d95" />
+                        <stop offset="25%" stop-color="#ddd6fe" />
+                        <stop offset="55%" stop-color="#8b5cf6" />
+                        <stop offset="85%" stop-color="#a78bfa" />
+                        <stop offset="100%" stop-color="#4c1d95" />
+                    </linearGradient>
+
+                    <!-- Heavy Premium Shadow -->
+                    <filter id="premium-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.1" />
+                    </filter>
+
+                    <!-- Aesthetic Glow behind elements -->
+                    <filter id="glow-effect" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur stdDeviation="12" result="blur" />
+                        <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    </filter>
+                </defs>
+
+                <!-- Solid Background Gradient -->
+                <rect width="1080" height="1920" fill="url(#bgGrad)" />
+
+                <!-- Ambient Radial Glow -->
+                <circle cx="540" cy="500" r="320" fill="${theme.accentColor}" opacity="0.08" filter="url(#glow-effect)" />
+
+                <!-- Double Frame Border -->
+                <rect x="90" y="90" width="900" height="1740" fill="none" stroke="${theme.borderColor}" stroke-width="4" opacity="0.4"/>
+                <rect x="100" y="100" width="880" height="1720" fill="none" stroke="white" stroke-width="2" opacity="0.2"/>
+
+                <!-- Header Brand Identity -->
+                <g transform="translate(0, 180)">
+                    <text x="540" y="0" font-family="'Inter', sans-serif" font-weight="900" font-size="30" fill="${theme.accentColor}" letter-spacing="14" text-anchor="middle">SWEET MUSE</text>
+                    <text x="540" y="45" font-family="'Playfair Display', serif" font-style="italic" font-weight="600" font-size="24" fill="${theme.textColor}" letter-spacing="2" text-anchor="middle">Elite Creative Visual Brief</text>
+                    <line x1="440" y1="75" x2="640" y2="75" stroke="${theme.borderColor}" stroke-width="3" stroke-linecap="round"/>
+                </g>
+
+                <!-- Dynamic Elegant Vector Illustration Showcase -->
+                ${cakeIllustration}
+
+                <!-- Lower Prompt Board (The "Wow Factor" Design centerpiece) -->
+                <g filter="url(#premium-shadow)" transform="translate(0, 80)">
+                    <!-- Board Outer Shell -->
+                    <rect x="110" y="870" width="860" height="710" rx="45" fill="${theme.glassBg}" stroke="${theme.borderColor}" stroke-width="5" />
+                    <rect x="118" y="878" width="844" height="694" rx="37" fill="none" stroke="white" stroke-width="3" opacity="0.6"/>
+
+                    <!-- Board Title Banner -->
+                    <rect x="110" y="870" width="860" height="130" rx="45" fill="${theme.textColor}" />
+                    <!-- Mask corners of header panel -->
+                    <rect x="110" y="950" width="860" height="50" fill="${theme.textColor}" />
+                    
+                    <text x="540" y="945" font-family="'Playfair Display', serif" font-weight="900" font-size="44" fill="white" text-anchor="middle">${mainHeadline}</text>
+                    <text x="540" y="982" font-family="'Inter', sans-serif" font-weight="900" font-size="16" fill="#FCD34D" letter-spacing="6" text-anchor="middle">PREMIUM CHATGPT IMAGE FORMULA</text>
+
+                    <!-- Technical Camera Specs & Aesthetic Pills -->
+                    <g transform="translate(170, 1060)">
+                        <!-- Tag 1 -->
+                        <rect x="0" y="0" width="220" height="55" rx="27" fill="${theme.badgeBg}" stroke="${theme.borderColor}" stroke-width="2"/>
+                        <text x="110" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="18" fill="${theme.badgeText}" text-anchor="middle">${tag1}</text>
+
+                        <!-- Tag 2 -->
+                        <g transform="translate(250, 0)">
+                            <rect x="0" y="0" width="250" height="55" rx="27" fill="${theme.badgeBg}" stroke="${theme.borderColor}" stroke-width="2"/>
+                            <text x="125" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="18" fill="${theme.badgeText}" text-anchor="middle">${tag2}</text>
+                        </g>
+
+                        <!-- Tag 3 -->
+                        <g transform="translate(530, 0)">
+                            <rect x="0" y="0" width="210" height="55" rx="27" fill="${theme.badgeBg}" stroke="${theme.borderColor}" stroke-width="2"/>
+                            <text x="105" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="18" fill="${theme.badgeText}" text-anchor="middle">${tag3}</text>
+                        </g>
+                    </g>
+
+                    <!-- Outer frame inside prompt display -->
+                    <rect x="145" y="1150" width="790" height="320" rx="25" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+                    <rect x="147" y="1152" width="786" height="316" rx="23" fill="none" stroke="white" stroke-width="2" />
+
+                    <!-- Prompt Text Injections -->
+                    ${promptTextBlocks}
+
+                    <!-- Copy instructions ribbon -->
+                    <rect x="145" y="1490" width="790" height="70" rx="20" fill="#FEF3C7" stroke="#FCD34D" stroke-width="2" />
+                    <text x="540" y="1532" font-family="'Inter', sans-serif" font-weight="800" font-size="18" fill="#92400E" text-anchor="middle">💡 Paste this formula directly into ChatGPT Plus (DALL-E 3)</text>
+                </g>
+
+                <!-- Footer Call To Action & Website Link -->
+                <g transform="translate(0, 1690)">
+                    <text x="540" y="0" font-family="'Inter', sans-serif" font-weight="900" font-size="20" fill="${theme.accentColor}" text-anchor="middle" letter-spacing="6">EXPLORE & CUSTOMISE</text>
+                    <text x="540" y="45" font-family="'Inter', sans-serif" font-weight="900" font-size="28" fill="${theme.textColor}" text-anchor="middle">www.sweetmuse.com.hk</text>
+                </g>
+            `;
+
+            svg.innerHTML = htmlContent;
+        }
+
+        function copyPostToClipboard() {
+            const textarea = document.getElementById("post-textarea");
+            textarea.select();
+            document.execCommand('copy');
+            showToast("📋 Copied Facebook post copy to clipboard!");
+        }
+
+        function resetCurrentPost() {
+            const categoryData = CAMPAIGN_DATABASE[currentIdx];
+            document.getElementById("post-textarea").value = categoryData.postTemplate;
+            calculateWords();
+            showToast("🔄 Post copy reset to original template.");
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById("toast-notif");
+            document.getElementById("toast-message").textContent = message;
+            toast.classList.remove("translate-y-20", "opacity-0", "pointer-events-none");
+            toast.classList.add("translate-y-0", "opacity-100");
+            
+            setTimeout(() => {
+                toast.classList.add("translate-y-20", "opacity-0", "pointer-events-none");
+                toast.classList.remove("translate-y-0", "opacity-100");
+            }, 3000);
+        }
+
+        function prevCategory() {
+            let nextIdx = currentIdx - 1;
+            if (nextIdx < 0) nextIdx = CAMPAIGN_DATABASE.length - 1;
+            loadCategory(nextIdx);
+        }
+
+        function nextCategory() {
+            let nextIdx = currentIdx + 1;
+            if (nextIdx >= CAMPAIGN_DATABASE.length) nextIdx = 0;
+            loadCategory(nextIdx);
+        }
+
+        function generateNext() {
+            nextCategory();
+            showToast(`Generating Campaign: ${CAMPAIGN_DATABASE[currentIdx].name}!`);
+        }
+
+        function updateVisualTexts() {
+            renderInfographic();
+        }
+
+        // Export high-resolution SVG vectors
+        function downloadAsSVG() {
+            const svgEl = document.getElementById("infographic-svg");
+            const svgString = new XMLSerializer().serializeToString(svgEl);
+            const blob = new Blob([svgString], {type: "image/svg+xml;charset=utf-8"});
+            const url = URL.createObjectURL(blob);
+            
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = `sweet-muse-brief-${CAMPAIGN_DATABASE[currentIdx].id}-9-16.svg`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast("✅ Successfully exported Premium Vector SVG Card!");
+        }
+
+        // Download high-resolution PNG file
+        function downloadAsPNG() {
+            const svgEl = document.getElementById("infographic-svg");
+            const svgString = new XMLSerializer().serializeToString(svgEl);
+            const svgBlob = new Blob([svgString], {type: 'image/svg+xml;charset=utf-8'});
+            const URLReader = window.URL || window.webkitURL || window;
+            const blobURL = URLReader.createObjectURL(svgBlob);
+            
+            const image = new Image();
+            image.onload = function() {
+                const canvas = document.createElement('canvas');
+                canvas.width = 1080;
+                canvas.height = 1920;
+                const context = canvas.getContext('2d');
+                context.drawImage(image, 0, 0, 1080, 1920);
+                
+                const pngURL = canvas.toDataURL('image/png');
+                const downloadLink = document.createElement('a');
+                downloadLink.href = pngURL;
+                downloadLink.download = `sweet-muse-brief-${CAMPAIGN_DATABASE[currentIdx].id}-9-16.png`;
+                document.body.appendChild(downloadLink);
+                downloadLink.click();
+                document.body.removeChild(downloadLink);
+                showToast("✅ High-Res PNG card downloaded successfully!");
+            };
+            image.src = blobURL;
+        }
+    </script>
+</body>
+</html>
