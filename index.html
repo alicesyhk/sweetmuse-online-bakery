@@ -184,6 +184,11 @@
                 <span class="hidden lg:inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100">
                     <span class="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-ping"></span> Live FB Compliance & Local SEO Engine
                 </span>
+                <!-- Custom Dessert Creator Trigger -->
+                <button onclick="openNewDessertModal()" class="bg-gradient-to-r from-amber-500 to-rose-600 hover:from-amber-600 hover:to-rose-700 text-white font-black px-3.5 py-2 rounded-xl text-xs uppercase tracking-wider transition shadow-md flex items-center space-x-1.5">
+                    <i class="fa-solid fa-plus-circle text-sm"></i>
+                    <span>Add Dessert Item</span>
+                </button>
                 <a href="https://www.sweetmuse.com.hk/" target="_blank" class="text-xs font-bold text-rose-600 hover:text-rose-700 bg-rose-50 px-4 py-2 rounded-xl border border-rose-100 transition duration-300 flex items-center space-x-1">
                     <span>Visit Store Site</span>
                     <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
@@ -212,7 +217,12 @@
                 </div>
                 
                 <div class="space-y-3">
-                    <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest block">Choose Campaign Concept</label>
+                    <div class="flex items-center justify-between">
+                        <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest block">Choose Campaign Concept</label>
+                        <button onclick="openNewDessertModal()" class="text-[10px] font-black text-rose-600 hover:text-rose-700 bg-rose-50 hover:bg-rose-100 px-2.5 py-1 rounded-lg border border-rose-200 transition flex items-center gap-1 uppercase tracking-wider">
+                            <i class="fa-solid fa-wand-magic-sparkles text-amber-500"></i> + New Dessert
+                        </button>
+                    </div>
                     <div class="relative">
                         <select id="category-dropdown" class="w-full bg-slate-50 border border-slate-200 rounded-xl py-3.5 px-4 text-xs font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-rose-500 focus:border-rose-500 transition appearance-none cursor-pointer">
                             <!-- Populated dynamically via JS -->
@@ -393,11 +403,11 @@
                 </svg>
             </div>
 
-            <!-- Copy Prompt Button (Dynamic Image Formula) -->
+            <!-- Copy Prompt Button (Dynamic Image Prompt) -->
             <div class="w-full max-w-[400px]">
                 <button onclick="copyPromptToClipboard()" class="w-full bg-gradient-to-r from-amber-500 to-rose-600 hover:from-amber-600 hover:to-rose-700 text-white font-black py-4 px-4 rounded-xl text-xs uppercase tracking-wider transition flex items-center justify-center space-x-2 shadow-md">
                     <i class="fa-solid fa-wand-magic-sparkles"></i>
-                    <span>Copy DALL-E 3 Image Formula</span>
+                    <span>Copy Image Prompt</span>
                 </button>
             </div>
 
@@ -424,6 +434,68 @@
         <div class="bg-slate-950 text-white text-xs font-semibold px-5 py-4 rounded-2xl shadow-2xl flex items-center space-x-3 border border-slate-800">
             <span class="p-2 bg-emerald-500/20 text-emerald-400 rounded-xl"><i class="fa-solid fa-circle-check text-base"></i></span>
             <span id="toast-message">Success! Prompt copied.</span>
+        </div>
+    </div>
+
+    <!-- AI New Dessert Item Generator Modal -->
+    <div id="new-dessert-modal" class="fixed inset-0 z-[110] flex items-center justify-center bg-slate-950/80 backdrop-blur-md p-4 hidden transition-all duration-300">
+        <div class="w-full max-w-xl bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl text-white relative overflow-hidden">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
+                <div class="flex items-center space-x-3">
+                    <div class="p-3 bg-gradient-to-br from-amber-500 to-rose-600 rounded-2xl text-white shadow-lg">
+                        <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-black serif-font text-white">Add New Dessert Item</h3>
+                        <p class="text-[11px] text-amber-400 font-bold uppercase tracking-widest">AI Strategist & Custom Item Architect</p>
+                    </div>
+                </div>
+                <button onclick="closeNewDessertModal()" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+
+            <form onsubmit="handleNewDessertSubmit(event)" class="space-y-5">
+                <div>
+                    <label class="block text-[11px] font-black uppercase tracking-wider text-slate-400 mb-2">Dessert Item / Campaign Name</label>
+                    <input id="ai-dessert-name" type="text" placeholder="e.g. French Canele Box, Matcha Mille Crepe, Durian Tart..." required class="w-full bg-slate-950/80 border border-slate-800 rounded-xl py-3.5 px-4 text-xs text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-rose-500 transition">
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[11px] font-black uppercase tracking-wider text-slate-400 mb-2">Palette Theme</label>
+                        <select id="ai-dessert-theme" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl py-3.5 px-4 text-xs text-white focus:outline-none focus:ring-2 focus:ring-rose-500 transition cursor-pointer">
+                            <option value="gold" selected>Gold Elegance</option>
+                            <option value="rose">Rose Luxury</option>
+                            <option value="emerald">Emerald Fresh</option>
+                            <option value="violet">Violet Velvet</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black uppercase tracking-wider text-slate-400 mb-2">Card Illustration Style</label>
+                        <select id="ai-dessert-style" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl py-3.5 px-4 text-xs text-white focus:outline-none focus:ring-2 focus:ring-rose-500 transition cursor-pointer">
+                            <option value="cupcake">Cupcake & Mini Pastry</option>
+                            <option value="milestone">Multi-Tiered Cake</option>
+                            <option value="animal">Sculpted Character</option>
+                            <option value="boys">Adventure & Modern</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="ai-gen-status" class="hidden p-3.5 bg-amber-500/10 border border-amber-500/30 rounded-xl text-amber-300 text-xs font-medium">
+                    <!-- Status message injected during AI fetch -->
+                </div>
+
+                <div class="pt-2 flex gap-3">
+                    <button type="submit" class="flex-1 bg-gradient-to-r from-amber-500 via-rose-500 to-violet-600 hover:from-amber-600 hover:to-violet-700 text-white font-extrabold py-3.5 px-4 rounded-xl text-xs uppercase tracking-widest transition-all duration-300 shadow-lg flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Auto-Generate with AI</span>
+                    </button>
+                    <button type="button" onclick="closeNewDessertModal()" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold py-3.5 px-5 rounded-xl text-xs uppercase tracking-wider transition">
+                        Cancel
+                    </button>
+                </div>
+            </form>
         </div>
     </div>
 
@@ -1025,188 +1097,6 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
                 ]
             }
         };
-        
-        let currentIdx = 0;
-        let selectedTheme = "gold";
-        let isSpun = false;
-        let activeSpunPrompt = "";
-
-        /**
-         * Toggles the visible block interface inside the auth card gateway
-         */
-        function toggleAuthMode(mode) {
-            const loginForm = document.getElementById("login-form");
-            const registerForm = document.getElementById("register-form");
-            const forgotForm = document.getElementById("forgot-form");
-            const switchDesc = document.getElementById("auth-switch-desc");
-
-            if (!loginForm || !registerForm || !forgotForm) return;
-
-            loginForm.classList.add("hidden");
-            registerForm.classList.add("hidden");
-            forgotForm.classList.add("hidden");
-
-            if (mode === 'login') {
-                loginForm.classList.remove("hidden");
-                if (switchDesc) {
-                    switchDesc.innerHTML = `Don't have an agency account? <button type="button" onclick="toggleAuthMode('register')" class="text-rose-400 font-bold hover:underline ml-1">Create Account</button>`;
-                }
-            } else if (mode === 'register') {
-                registerForm.classList.remove("hidden");
-                if (switchDesc) {
-                    switchDesc.innerHTML = `Already have an account? <button type="button" onclick="toggleAuthMode('login')" class="text-rose-400 font-bold hover:underline ml-1">Sign In</button>`;
-                }
-            } else if (mode === 'forgot') {
-                forgotForm.classList.remove("hidden");
-                if (switchDesc) {
-                    switchDesc.innerHTML = `Remembered your credentials? <button type="button" onclick="toggleAuthMode('login')" class="text-rose-400 font-bold hover:underline ml-1">Sign In</button>`;
-                }
-            }
-        }
-
-        /**
-         * Validates email/password credentials and logs user seamlessly into Studio
-         */
-        function handleLogin(event) {
-            if (event) event.preventDefault();
-            const emailInput = document.getElementById("login-email");
-            const passwordInput = document.getElementById("login-password");
-
-            let emailVal = emailInput && emailInput.value ? emailInput.value.trim().toLowerCase() : "";
-            let passVal = passwordInput ? passwordInput.value : "";
-
-            if (!emailVal) {
-                emailVal = "demo@sweetmuse.com";
-            }
-
-            let users = [];
-            try {
-                users = JSON.parse(safeGetStorage('sm_users')) || [];
-            } catch (e) {
-                users = [];
-            }
-
-            const matchedUser = users.find(u => u.email === emailVal);
-
-            if (matchedUser) {
-                completeUserSession(emailVal);
-            } else {
-                users.push({ email: emailVal, password: passVal || "password123" });
-                safeSetStorage('sm_users', JSON.stringify(users));
-                completeUserSession(emailVal);
-            }
-        }
-
-        /**
-         * Registers a brand-new user session
-         */
-        function handleRegister(event) {
-            if (event) event.preventDefault();
-            const emailInput = document.getElementById("register-email");
-            const passwordInput = document.getElementById("register-password");
-
-            let emailVal = emailInput && emailInput.value ? emailInput.value.trim().toLowerCase() : "demo@sweetmuse.com";
-            let passVal = passwordInput ? passwordInput.value : "password123";
-
-            let users = [];
-            try {
-                users = JSON.parse(safeGetStorage('sm_users')) || [];
-            } catch (e) {
-                users = [];
-            }
-
-            const exists = users.some(u => u.email === emailVal);
-
-            if (exists) {
-                completeUserSession(emailVal);
-            } else {
-                users.push({ email: emailVal, password: passVal });
-                safeSetStorage('sm_users', JSON.stringify(users));
-                completeUserSession(emailVal);
-            }
-        }
-
-        /**
-         * Simulates password recovery transmission
-         */
-        function handleForgotPassword(event) {
-            if (event) event.preventDefault();
-            const emailInput = document.getElementById("forgot-email");
-            const emailVal = emailInput && emailInput.value ? emailInput.value.trim().toLowerCase() : "demo@sweetmuse.com";
-
-            showToast(`📧 Password reset instructions transmitted to: ${emailVal}`);
-            toggleAuthMode('login');
-        }
-
-        /**
-         * Quick access guest shortcut to simplify platform access
-         */
-        function quickDemoLogin() {
-            const emailInput = document.getElementById("login-email");
-            const passwordInput = document.getElementById("login-password");
-            
-            if (emailInput) emailInput.value = "demo@sweetmuse.com";
-            if (passwordInput) passwordInput.value = "password123";
-            
-            completeUserSession("demo@sweetmuse.com");
-        }
-
-        /**
-         * Completes session initiation and hides gateway UI overlay
-         */
-        function completeUserSession(email) {
-            safeSetStorage('sm_active_session', email);
-            
-            const authGate = document.getElementById("auth-gate");
-            if (authGate) {
-                authGate.classList.add("opacity-0", "pointer-events-none");
-                setTimeout(() => {
-                    authGate.classList.add("hidden");
-                }, 500);
-            }
-            
-            const mainHeader = document.getElementById("main-header");
-            if (mainHeader) {
-                mainHeader.classList.remove("hidden");
-            }
-            
-            const mainContent = document.getElementById("main-content");
-            if (mainContent) {
-                mainContent.classList.remove("hidden");
-            }
-
-            calculateWords();
-            renderInfographic();
-
-            showToast(`🚀 Welcome to Sweet Muse Studio!`);
-        }
-
-        /**
-         * Clears active profile session and reveals authentication screen
-         */
-        function logout() {
-            safeRemoveStorage('sm_active_session');
-            
-            const authGate = document.getElementById("auth-gate");
-            if (authGate) {
-                authGate.classList.remove("hidden");
-                void authGate.offsetWidth;
-                authGate.classList.remove("opacity-0", "pointer-events-none");
-            }
-
-            const mainHeader = document.getElementById("main-header");
-            if (mainHeader) {
-                mainHeader.classList.add("hidden");
-            }
-
-            const mainContent = document.getElementById("main-content");
-            if (mainContent) {
-                mainContent.classList.add("hidden");
-            }
-
-            toggleAuthMode('login');
-            showToast("🔒 Securely signed out of your agency dashboard.");
-        }
 
         const THEME_PRESETS = {
             gold: {
@@ -1258,12 +1148,278 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
                 glassBg: "rgba(30, 27, 75, 0.85)"
             }
         };
+        
+        let currentIdx = 0;
+        let selectedTheme = "gold";
+        let isSpun = false;
+        let activeSpunPrompt = "";
 
-        /**
-         * Dynamic Content Spinner & Prompt Mutator
-         */
+        function toggleAuthMode(mode) {
+            const loginForm = document.getElementById("login-form");
+            const registerForm = document.getElementById("register-form");
+            const forgotForm = document.getElementById("forgot-form");
+            const switchDesc = document.getElementById("auth-switch-desc");
+
+            if (!loginForm || !registerForm || !forgotForm) return;
+
+            loginForm.classList.add("hidden");
+            registerForm.classList.add("hidden");
+            forgotForm.classList.add("hidden");
+
+            if (mode === 'login') {
+                loginForm.classList.remove("hidden");
+                if (switchDesc) {
+                    switchDesc.innerHTML = `Don't have an agency account? <button type="button" onclick="toggleAuthMode('register')" class="text-rose-400 font-bold hover:underline ml-1">Create Account</button>`;
+                }
+            } else if (mode === 'register') {
+                registerForm.classList.remove("hidden");
+                if (switchDesc) {
+                    switchDesc.innerHTML = `Already have an account? <button type="button" onclick="toggleAuthMode('login')" class="text-rose-400 font-bold hover:underline ml-1">Sign In</button>`;
+                }
+            } else if (mode === 'forgot') {
+                forgotForm.classList.remove("hidden");
+                if (switchDesc) {
+                    switchDesc.innerHTML = `Remembered your credentials? <button type="button" onclick="toggleAuthMode('login')" class="text-rose-400 font-bold hover:underline ml-1">Sign In</button>`;
+                }
+            }
+        }
+
+        function handleLogin(event) {
+            if (event) event.preventDefault();
+            const emailInput = document.getElementById("login-email");
+            const passwordInput = document.getElementById("login-password");
+
+            let emailVal = emailInput && emailInput.value ? emailInput.value.trim().toLowerCase() : "";
+            let passVal = passwordInput ? passwordInput.value : "";
+
+            if (!emailVal) {
+                emailVal = "demo@sweetmuse.com";
+            }
+
+            let users = [];
+            try {
+                users = JSON.parse(safeGetStorage('sm_users')) || [];
+            } catch (e) {
+                users = [];
+            }
+
+            const matchedUser = users.find(u => u.email === emailVal);
+
+            if (matchedUser) {
+                completeUserSession(emailVal);
+            } else {
+                users.push({ email: emailVal, password: passVal || "password123" });
+                safeSetStorage('sm_users', JSON.stringify(users));
+                completeUserSession(emailVal);
+            }
+        }
+
+        function handleRegister(event) {
+            if (event) event.preventDefault();
+            const emailInput = document.getElementById("register-email");
+            const passwordInput = document.getElementById("register-password");
+
+            let emailVal = emailInput && emailInput.value ? emailInput.value.trim().toLowerCase() : "demo@sweetmuse.com";
+            let passVal = passwordInput ? passwordInput.value : "password123";
+
+            let users = [];
+            try {
+                users = JSON.parse(safeGetStorage('sm_users')) || [];
+            } catch (e) { users = []; }
+
+            users.push({ email: emailVal, password: passVal });
+            safeSetStorage('sm_users', JSON.stringify(users));
+            completeUserSession(emailVal);
+        }
+
+        function handleForgotPassword(event) {
+            if (event) event.preventDefault();
+            showToast("Password reset instructions transmitted!");
+            toggleAuthMode('login');
+        }
+
+        function quickDemoLogin() {
+            completeUserSession("demo@sweetmuse.com");
+        }
+
+        function completeUserSession(email) {
+            safeSetStorage('sm_active_session', email);
+            const authGate = document.getElementById("auth-gate");
+            const mainHeader = document.getElementById("main-header");
+            const mainContent = document.getElementById("main-content");
+
+            if (authGate) authGate.classList.add("opacity-0", "pointer-events-none", "hidden");
+            if (mainHeader) mainHeader.classList.remove("hidden");
+            if (mainContent) mainContent.classList.remove("hidden");
+
+            showToast(`🚀 Welcome to Sweet Muse Studio!`);
+        }
+
+        function logout() {
+            safeRemoveStorage('sm_active_session');
+            const authGate = document.getElementById("auth-gate");
+            const mainHeader = document.getElementById("main-header");
+            const mainContent = document.getElementById("main-content");
+
+            if (authGate) authGate.classList.remove("opacity-0", "pointer-events-none", "hidden");
+            if (mainHeader) mainHeader.classList.add("hidden");
+            if (mainContent) mainContent.classList.add("hidden");
+
+            toggleAuthMode('login');
+            showToast("🔒 Signed out safely.");
+        }
+
+        function getFullDatabase() {
+            let customItems = [];
+            try {
+                const stored = safeGetStorage('sm_custom_campaigns');
+                if (stored) customItems = JSON.parse(stored);
+            } catch (e) { customItems = []; }
+            return [...CAMPAIGN_DATABASE, ...customItems];
+        }
+
+        function openNewDessertModal() {
+            const modal = document.getElementById("new-dessert-modal");
+            if (modal) {
+                modal.classList.remove("hidden");
+                const nameInput = document.getElementById("ai-dessert-name");
+                if (nameInput) nameInput.focus();
+            }
+        }
+
+        function closeNewDessertModal() {
+            const modal = document.getElementById("new-dessert-modal");
+            if (modal) modal.classList.add("hidden");
+        }
+
+        async function handleNewDessertSubmit(event) {
+            if (event) event.preventDefault();
+            const nameInput = document.getElementById("ai-dessert-name");
+            const themeInput = document.getElementById("ai-dessert-theme");
+            const styleInput = document.getElementById("ai-dessert-style");
+            const statusEl = document.getElementById("ai-gen-status");
+
+            const dessertName = nameInput ? nameInput.value.trim() : "";
+            const chosenTheme = themeInput ? themeInput.value : "gold";
+            const chosenStyle = styleInput ? styleInput.value : "cupcake";
+
+            if (!dessertName) return;
+
+            if (statusEl) {
+                statusEl.classList.remove("hidden");
+                statusEl.innerHTML = `<i class="fa-solid fa-spinner fa-spin text-amber-400 mr-2"></i> Drafting HK local SEO copy & DALL-E 3 prompt with AI...`;
+            }
+
+            const systemPrompt = `You are a 20+ year senior social media strategist for 'Sweet Muse', a luxury bespoke cake bakery in Hong Kong (website: https://www.sweetmuse.com.hk/).
+Create a complete campaign strategy object for a new dessert item.
+Output MUST be valid JSON only, with this exact schema:
+{
+  "id": "custom-kebab-case-id",
+  "name": "Display Name",
+  "theme": "${chosenTheme}",
+  "graphicType": "${chosenStyle}",
+  "metaTags": ["Tag1", "Tag2", "Tag3"],
+  "seoKeywords": ["custom keyword Hong Kong", "keyword HK"],
+  "coreObject": "detailed core subject description for DALL-E prompt",
+  "originalPrompt": "Luxury editorial food photography of [coreObject], professional lighting, shallow depth of field, 85mm lens, vertical 9:16 aspect ratio.",
+  "originalPost": "Complete FB post caption (150-200 words) with hook, storytelling with HK SEO keywords, CTA, autolink https://www.sweetmuse.com.hk/ and exactly 10 hashtags including #SweetMuseHK.",
+  "infographic": {
+    "title": "UPPERCASE TITLE",
+    "subtitle": "Short Subtitle",
+    "f1": "Feature 1",
+    "f2": "Feature 2",
+    "f3": "Feature 3"
+  }
+}`;
+
+            const userQuery = `Draft strategy for dessert item: "${dessertName}"`;
+
+            try {
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: userQuery }] }],
+                        systemInstruction: { parts: [{ text: systemPrompt }] },
+                        generationConfig: { responseMimeType: "application/json" }
+                    })
+                });
+
+                const result = await response.json();
+                const jsonText = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                if (jsonText) {
+                    const campaignObj = JSON.parse(jsonText);
+                    saveAndSelectCustomCampaign(campaignObj);
+                } else {
+                    throw new Error("No JSON payload returned");
+                }
+            } catch (err) {
+                console.warn("AI generation fallback activated:", err);
+                const fallbackId = "custom-" + dessertName.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+                const fallbackObj = {
+                    id: fallbackId,
+                    name: dessertName,
+                    theme: chosenTheme,
+                    graphicType: chosenStyle,
+                    metaTags: ["Artisanal", "Bespoke HK", "Gourmet"],
+                    seoKeywords: [`custom ${dessertName.toLowerCase()} Hong Kong`, `${dessertName.toLowerCase()} HK`],
+                    coreObject: `an exquisite artisanal ${dessertName} with delicate gold leaf and edible flowers`,
+                    originalPrompt: `Luxury editorial food photography of an exquisite artisanal ${dessertName} with delicate gold leaf accents on a luxury marble pedestal, shallow depth of field, 85mm lens, vertical 9:16 aspect ratio.`,
+                    originalPost: `Stop scrolling! 🛑 Looking for the most exquisite ${dessertName.toLowerCase()} in Hong Kong?\n\nOur pastry artisans at Sweet Muse have created the ultimate gourmet creation. For custom ${dessertName.toLowerCase()} Hong Kong celebrations, we use only premium low-sugar ingredients crafted specifically for refined local palates.\n\nEach creation is custom-built for your special occasion. Order yours today!\n\nWhat is your favorite flavor? Drop it in the comments below and share with a friend!\n\nDiscover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/\n\n#SweetMuseHK #CustomDesserts #${dessertName.replace(/[^a-zA-Z0-9]/g, '')} #HongKongBakery #GourmetPastry #HongKongFoodies #InstaCakes #DessertArt #BespokeCakes #LuxurySweets`,
+                    infographic: {
+                        title: dessertName.toUpperCase().slice(0, 22),
+                        subtitle: "Bespoke Gourmet Artistry",
+                        f1: "Handcrafted Daily in HK",
+                        f2: "Low-Sugar Recipe",
+                        f3: "Custom Design Available"
+                    }
+                };
+                saveAndSelectCustomCampaign(fallbackObj);
+            } finally {
+                if (statusEl) statusEl.classList.add("hidden");
+            }
+        }
+
+        function saveAndSelectCustomCampaign(campaignObj) {
+            let customItems = [];
+            try {
+                const stored = safeGetStorage('sm_custom_campaigns');
+                if (stored) customItems = JSON.parse(stored);
+            } catch (e) { customItems = []; }
+
+            customItems.push(campaignObj);
+            safeSetStorage('sm_custom_campaigns', JSON.stringify(customItems));
+
+            refreshDropdown();
+            closeNewDessertModal();
+
+            const allCampaigns = getFullDatabase();
+            const newIndex = allCampaigns.length - 1;
+            loadCategory(newIndex);
+
+            showToast(`✨ Added custom dessert strategy: "${campaignObj.name}"!`);
+        }
+
+        function refreshDropdown() {
+            const dropdown = document.getElementById("category-dropdown");
+            if (!dropdown) return;
+            dropdown.innerHTML = "";
+            
+            const allCampaigns = getFullDatabase();
+            allCampaigns.forEach((category, idx) => {
+                const option = document.createElement("option");
+                option.value = idx;
+                option.textContent = category.name + (idx >= CAMPAIGN_DATABASE.length ? " ⭐ (Custom)" : "");
+                dropdown.appendChild(option);
+            });
+        }
+
         function spinContent(index) {
-            const data = CAMPAIGN_DATABASE[index];
+            const allCampaigns = getFullDatabase();
+            const data = allCampaigns[index];
             const targetSEOKeyword = data.seoKeywords[0]; 
             
             let hook = SPIN_ASSETS.hooks[Math.floor(Math.random() * SPIN_ASSETS.hooks.length)];
@@ -1355,7 +1511,8 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
         function loadCategory(index) {
             currentIdx = index;
             isSpun = false;
-            const categoryData = CAMPAIGN_DATABASE[index];
+            const allCampaigns = getFullDatabase();
+            const categoryData = allCampaigns[index];
             if (!categoryData) return;
 
             const dropdown = document.getElementById("category-dropdown");
@@ -1368,7 +1525,7 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
             if (postText) postText.value = categoryData.originalPost;
 
             const indexBadge = document.getElementById("current-index-badge");
-            if (indexBadge) indexBadge.textContent = `${index + 1} / ${CAMPAIGN_DATABASE.length}`;
+            if (indexBadge) indexBadge.textContent = `${index + 1} / ${allCampaigns.length}`;
             
             const customHeadline = document.getElementById("info-custom-headline");
             if (customHeadline) customHeadline.value = categoryData.infographic.title;
@@ -1381,7 +1538,7 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
 
             const varLabel = document.getElementById("variant-label");
             if (varLabel) {
-                varLabel.textContent = "Original Template";
+                varLabel.textContent = index >= CAMPAIGN_DATABASE.length ? "⭐ Custom Dessert Strategy" : "Original Template";
                 varLabel.className = "text-[10px] bg-slate-100 text-slate-600 font-bold uppercase px-2 py-1 rounded-md";
             }
 
@@ -1402,7 +1559,7 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
             
             const postText = document.getElementById("post-textarea");
             if (postText) postText.value = spunData.copy;
-
+            
             activeSpunPrompt = spunData.prompt;
             isSpun = true;
 
@@ -1424,16 +1581,10 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
 
         window.onload = function () {
             try {
+                refreshDropdown();
+
                 const dropdown = document.getElementById("category-dropdown");
                 if (dropdown) {
-                    dropdown.innerHTML = "";
-                    CAMPAIGN_DATABASE.forEach((category, idx) => {
-                        const option = document.createElement("option");
-                        option.value = idx;
-                        option.textContent = category.name;
-                        dropdown.appendChild(option);
-                    });
-
                     dropdown.addEventListener("change", function(e) {
                         loadCategory(parseInt(e.target.value));
                     });
@@ -1490,7 +1641,8 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
         }
 
         function checkSEOKeywords(text) {
-            const categoryData = CAMPAIGN_DATABASE[currentIdx];
+            const allCampaigns = getFullDatabase();
+            const categoryData = allCampaigns[currentIdx];
             const listContainer = document.getElementById("seo-keyword-list");
             if (!categoryData || !listContainer) return;
 
@@ -1683,7 +1835,9 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
         }
 
         function renderInfographic() {
-            const data = CAMPAIGN_DATABASE[currentIdx];
+            const allCampaigns = getFullDatabase();
+            const data = allCampaigns[currentIdx];
+            if (!data) return;
             const theme = THEME_PRESETS[selectedTheme];
 
             const headlineInput = document.getElementById("info-custom-headline");
@@ -1778,7 +1932,7 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
                     <rect x="110" y="950" width="860" height="50" fill="${theme.textColor}" />
                     
                     <text x="540" y="945" font-family="'Playfair Display', serif" font-weight="900" font-size="44" fill="white" text-anchor="middle">${mainHeadline}</text>
-                    <text x="540" y="982" font-family="'Inter', sans-serif" font-weight="900" font-size="16" fill="#1e293b" letter-spacing="6" text-anchor="middle">PREMIUM DALL-E 3 IMAGE FORMULA</text>
+                    <text x="540" y="982" font-family="'Inter', sans-serif" font-weight="900" font-size="16" fill="#1e293b" letter-spacing="6" text-anchor="middle">PREMIUM IMAGE PROMPT</text>
 
                     <g transform="translate(170, 1060)">
                         <rect x="0" y="0" width="220" height="55" rx="27" fill="${theme.badgeBg}" stroke="${theme.borderColor}" stroke-width="2"/>
@@ -1801,7 +1955,7 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
                     ${promptTextBlocks}
 
                     <rect x="145" y="1490" width="790" height="70" rx="20" fill="#FEF3C7" stroke="#FCD34D" stroke-width="2" />
-                    <text x="540" y="1532" font-family="'Inter', sans-serif" font-weight="800" font-size="18" fill="#92400E" text-anchor="middle">💡 Paste this formula directly into ChatGPT Plus (DALL-E 3)</text>
+                    <text x="540" y="1532" font-family="'Inter', sans-serif" font-weight="800" font-size="18" fill="#92400E" text-anchor="middle">💡 Paste this prompt directly into ChatGPT, Midjourney, or Flux</text>
                 </g>
 
                 <g transform="translate(0, 1690)">
@@ -1862,14 +2016,16 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
         }
 
         function prevCategory() {
+            const allCampaigns = getFullDatabase();
             let nextIdx = currentIdx - 1;
-            if (nextIdx < 0) nextIdx = CAMPAIGN_DATABASE.length - 1;
+            if (nextIdx < 0) nextIdx = allCampaigns.length - 1;
             loadCategory(nextIdx);
         }
 
         function nextCategory() {
+            const allCampaigns = getFullDatabase();
             let nextIdx = currentIdx + 1;
-            if (nextIdx >= CAMPAIGN_DATABASE.length) nextIdx = 0;
+            if (nextIdx >= allCampaigns.length) nextIdx = 0;
             loadCategory(nextIdx);
         }
 
@@ -1916,7 +2072,7 @@ Discover more customised cake and dessert ideas at https://www.sweetmuse.com.hk/
                     downloadLink.download = `sweet-muse-brief-${CAMPAIGN_DATABASE[currentIdx].id}-9-16.png`;
                     document.body.appendChild(downloadLink);
                     downloadLink.click();
-                    document.body.removeChild(downloadLink);
+                    downloadLink.remove();
                     showToast("✅ High-Res PNG card downloaded successfully!");
                 };
                 image.src = blobURL;
